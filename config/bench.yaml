@@ -1,0 +1,46 @@
+# -----------------------------------------------------------------------------
+# Bench description: instruments, probe plan and channel map.
+#
+# For a real lab, replace the resource strings (e.g. "USB0::0x2A8D::0x1202::MY59001234::INSTR",
+# "TCPIP0::192.168.1.50::inst0::INSTR"). With --sim they are ignored and a
+# simulated bench is started on localhost instead.
+# -----------------------------------------------------------------------------
+resources:
+  psu:      "TCPIP0::192.168.1.10::5025::SOCKET"   # bench supply (VIN)
+  load:     "TCPIP0::192.168.1.11::5025::SOCKET"   # DC electronic load on 0V9_CORE
+  daq:      "TCPIP0::192.168.1.12::5025::SOCKET"   # DMM + relay mux
+  chamber:  "TCPIP0::192.168.1.13::5025::SOCKET"   # thermal chamber / forcing system
+  boardctl: "TCPIP0::192.168.1.14::5025::SOCKET"   # DUT board controller (margining, boot status)
+  scope:    "TCPIP0::192.168.1.15::5025::SOCKET"   # 8-channel oscilloscope
+
+vin_current_limit_a: 3.0
+
+# Probe plan: which board test point is on which scope channel. Probe points
+# are picked from the schematic (net names) and the PCB layout (test pads
+# closest to the load, not to the regulator, so the measurement includes the
+# plane drop the load actually sees).
+scope_channels:
+  3V3_AUX:  {channel: 1, testpoint: TP12, probe: 10, scale: 0.50,  offset: 1.65}
+  1V8_IO:   {channel: 2, testpoint: TP14, probe: 10, scale: 0.25,  offset: 0.90}
+  0V9_CORE: {channel: 3, testpoint: TP21, probe: 10, scale: 0.125, offset: 0.45}
+  1V2_DDR:  {channel: 4, testpoint: TP25, probe: 10, scale: 0.20,  offset: 0.60}
+  RESET_N:  {channel: 5, testpoint: TP3,  probe: 10, scale: 0.50,  offset: 1.65}
+  PLL_LOCK: {channel: 6, testpoint: TP4,  probe: 10, scale: 0.25,  offset: 0.90}
+  VIN:      {channel: 7, testpoint: J1,   probe: 10, scale: 1.00,  offset: 3.00}
+  REFCLK:   {channel: 8, testpoint: TP7,  probe: 10, scale: 0.25,  offset: 0.90}
+
+# Ripple is measured differently: AC coupling, 20 MHz bandwidth limit and a
+# ground spring at the test pad (a long ground lead picks up switching-edge
+# ringing that is not on the rail).
+ripple:
+  coupling: AC
+  bw_limit: true
+  scale: 0.005          # V/div
+  timebase: 1.0e-6      # s/div -> 10 us window, several switching cycles
+
+daq_channels: {3V3_AUX: 101, 1V8_IO: 102, 0V9_CORE: 103, 1V2_DDR: 104, VIN: 105}
+
+load_transient:
+  rail: 0V9_CORE
+  scale: 0.010
+  timebase: 20.0e-6

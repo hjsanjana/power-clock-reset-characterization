@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcrbench"
+version = "1.0.0"
+description = "Automated power, clock and reset characterisation over SCPI/PyVISA, with a simulated bench for development and CI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sanjana Halavarthi Jagadeesha" }]
+dependencies = ["pyvisa>=1.13", "pyvisa-py>=0.7", "numpy>=1.24", "matplotlib>=3.7", "PyYAML>=6"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+pcrbench = "pcrbench.__main__:main"
+
+[tool.setuptools]
+packages = ["pcrbench", "pcrbench.sim"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

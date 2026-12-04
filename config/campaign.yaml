@@ -1,0 +1,9 @@
+# Characterisation campaign: corners and repeats
+temperatures_c: [-40, 25, 85]
+vin_v: [4.75, 5.00, 5.25]
+power_up_repeats: 5
+load_step_repeats: 3
+shmoo:
+  rail: 0V9_CORE
+  margins_pct: [-10, -7.5, -5, -2.5, 0, 2.5, 5, 7.5, 10]
+  vin_v: 5.0

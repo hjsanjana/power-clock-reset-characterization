@@ -1,0 +1,1307 @@
+corner,temp_c,vin,test,item,value,unit,lo,hi,status,repeat
+-40C/4.75V,-40,4.75,power_up,3V3_AUX ramp 10-90%,0.7376495098039213,ms,0.3,3.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,3V3_AUX overshoot,1.2579512009874032,%,,3.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,3V3_AUX settling (+/-2%),0.11115882352941185,ms,,1.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,0
+-40C/4.75V,-40,4.75,power_up,1V8_IO ramp 10-90%,0.5901130434782611,ms,0.3,3.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,1V8_IO overshoot,1.8611932510001867,%,,3.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,1V8_IO settling (+/-2%),0.090541304347826,ms,,1.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,0
+-40C/4.75V,-40,4.75,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,0V9_CORE overshoot,1.9867549668874058,%,,3.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,0V9_CORE settling (+/-2%),0.08906000000000018,ms,,1.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,0
+-40C/4.75V,-40,4.75,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,1V2_DDR overshoot,2.9964501983712943,%,,3.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,0
+-40C/4.75V,-40,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,0
+-40C/4.75V,-40,4.75,sequence,rail order,1.0,bool,1.0,,PASS,0
+-40C/4.75V,-40,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4737544757033251,ms,0.1,,PASS,0
+-40C/4.75V,-40,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478255,ms,0.1,,PASS,0
+-40C/4.75V,-40,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,0
+-40C/4.75V,-40,4.75,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,0
+-40C/4.75V,-40,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,0
+-40C/4.75V,-40,4.75,clock,PLL lock before reset release,7013.25,us,100,,PASS,0
+-40C/4.75V,-40,4.75,power_up,3V3_AUX ramp 10-90%,0.7376495098039213,ms,0.3,3.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,3V3_AUX overshoot,1.2579512009874032,%,,3.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,3V3_AUX settling (+/-2%),0.11115882352941185,ms,,1.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,1
+-40C/4.75V,-40,4.75,power_up,1V8_IO ramp 10-90%,0.5901130434782611,ms,0.3,3.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,1V8_IO overshoot,1.8611932510001867,%,,3.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,1V8_IO settling (+/-2%),0.090541304347826,ms,,1.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,1
+-40C/4.75V,-40,4.75,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,0V9_CORE overshoot,1.9867549668874058,%,,3.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,0V9_CORE settling (+/-2%),0.08906000000000018,ms,,1.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,1
+-40C/4.75V,-40,4.75,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,1V2_DDR overshoot,2.9964501983712943,%,,3.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,1
+-40C/4.75V,-40,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,1
+-40C/4.75V,-40,4.75,sequence,rail order,1.0,bool,1.0,,PASS,1
+-40C/4.75V,-40,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4737544757033251,ms,0.1,,PASS,1
+-40C/4.75V,-40,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478255,ms,0.1,,PASS,1
+-40C/4.75V,-40,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,1
+-40C/4.75V,-40,4.75,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,1
+-40C/4.75V,-40,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,1
+-40C/4.75V,-40,4.75,clock,PLL lock before reset release,7013.25,us,100,,PASS,1
+-40C/4.75V,-40,4.75,power_up,3V3_AUX ramp 10-90%,0.7376495098039213,ms,0.3,3.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,3V3_AUX overshoot,1.2579512009874032,%,,3.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,3V3_AUX settling (+/-2%),0.11115882352941185,ms,,1.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,2
+-40C/4.75V,-40,4.75,power_up,1V8_IO ramp 10-90%,0.5901130434782611,ms,0.3,3.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,1V8_IO overshoot,1.8611932510001867,%,,3.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,1V8_IO settling (+/-2%),0.090541304347826,ms,,1.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,2
+-40C/4.75V,-40,4.75,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,0V9_CORE overshoot,1.9867549668874058,%,,3.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,0V9_CORE settling (+/-2%),0.08906000000000018,ms,,1.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,2
+-40C/4.75V,-40,4.75,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,1V2_DDR overshoot,2.9964501983712943,%,,3.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,2
+-40C/4.75V,-40,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,2
+-40C/4.75V,-40,4.75,sequence,rail order,1.0,bool,1.0,,PASS,2
+-40C/4.75V,-40,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4737544757033251,ms,0.1,,PASS,2
+-40C/4.75V,-40,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478255,ms,0.1,,PASS,2
+-40C/4.75V,-40,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,2
+-40C/4.75V,-40,4.75,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,2
+-40C/4.75V,-40,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,2
+-40C/4.75V,-40,4.75,clock,PLL lock before reset release,7013.25,us,100,,PASS,2
+-40C/4.75V,-40,4.75,power_up,3V3_AUX ramp 10-90%,0.7376495098039213,ms,0.3,3.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,3V3_AUX overshoot,1.2579512009874032,%,,3.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,3V3_AUX settling (+/-2%),0.11115882352941185,ms,,1.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,3
+-40C/4.75V,-40,4.75,power_up,1V8_IO ramp 10-90%,0.5901130434782611,ms,0.3,3.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,1V8_IO overshoot,1.8611932510001867,%,,3.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,1V8_IO settling (+/-2%),0.090541304347826,ms,,1.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,3
+-40C/4.75V,-40,4.75,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,0V9_CORE overshoot,1.9867549668874058,%,,3.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,0V9_CORE settling (+/-2%),0.08906000000000018,ms,,1.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,3
+-40C/4.75V,-40,4.75,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,1V2_DDR overshoot,2.9964501983712943,%,,3.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,3
+-40C/4.75V,-40,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,3
+-40C/4.75V,-40,4.75,sequence,rail order,1.0,bool,1.0,,PASS,3
+-40C/4.75V,-40,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4737544757033251,ms,0.1,,PASS,3
+-40C/4.75V,-40,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478255,ms,0.1,,PASS,3
+-40C/4.75V,-40,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,3
+-40C/4.75V,-40,4.75,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,3
+-40C/4.75V,-40,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,3
+-40C/4.75V,-40,4.75,clock,PLL lock before reset release,7013.25,us,100,,PASS,3
+-40C/4.75V,-40,4.75,power_up,3V3_AUX ramp 10-90%,0.7376495098039213,ms,0.3,3.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,3V3_AUX overshoot,1.2579512009874032,%,,3.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,3V3_AUX settling (+/-2%),0.11115882352941185,ms,,1.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,4
+-40C/4.75V,-40,4.75,power_up,1V8_IO ramp 10-90%,0.5901130434782611,ms,0.3,3.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,1V8_IO overshoot,1.8611932510001867,%,,3.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,1V8_IO settling (+/-2%),0.090541304347826,ms,,1.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,4
+-40C/4.75V,-40,4.75,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,0V9_CORE overshoot,1.9867549668874058,%,,3.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,0V9_CORE settling (+/-2%),0.08906000000000018,ms,,1.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,4
+-40C/4.75V,-40,4.75,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,1V2_DDR overshoot,2.9964501983712943,%,,3.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,4
+-40C/4.75V,-40,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,4
+-40C/4.75V,-40,4.75,sequence,rail order,1.0,bool,1.0,,PASS,4
+-40C/4.75V,-40,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4737544757033251,ms,0.1,,PASS,4
+-40C/4.75V,-40,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478255,ms,0.1,,PASS,4
+-40C/4.75V,-40,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,4
+-40C/4.75V,-40,4.75,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,4
+-40C/4.75V,-40,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,4
+-40C/4.75V,-40,4.75,clock,PLL lock before reset release,7013.25,us,100,,PASS,4
+-40C/4.75V,-40,4.75,clock,REFCLK frequency error,56.182931625459176,ppm,-100,100,PASS,0
+-40C/4.75V,-40,4.75,clock,REFCLK duty cycle,50.00280914658109,%,45,55,PASS,0
+-40C/4.75V,-40,4.75,clock,REFCLK cycles in window before reset,90.0,count,50,,PASS,0
+-40C/4.75V,-40,4.75,clock,REFCLK period jitter (rms),21.080520268865605,ps,,,PASS,0
+-40C/4.75V,-40,4.75,ripple,3V3_AUX ripple p-p (20 MHz BWL),16.367187499999996,mV,,40,PASS,0
+-40C/4.75V,-40,4.75,ripple,3V3_AUX ripple rms,3.551556923058457,mV,,,PASS,0
+-40C/4.75V,-40,4.75,ripple,1V8_IO ripple p-p (20 MHz BWL),10.234375,mV,,25,PASS,0
+-40C/4.75V,-40,4.75,ripple,1V8_IO ripple rms,2.2635343257626204,mV,,,PASS,0
+-40C/4.75V,-40,4.75,ripple,0V9_CORE ripple p-p (20 MHz BWL),10.625,mV,,12,PASS,0
+-40C/4.75V,-40,4.75,ripple,0V9_CORE ripple rms,2.329027538818937,mV,,,PASS,0
+-40C/4.75V,-40,4.75,ripple,1V2_DDR ripple p-p (20 MHz BWL),10.5859375,mV,,20,PASS,0
+-40C/4.75V,-40,4.75,ripple,1V2_DDR ripple rms,2.367501477861598,mV,,,PASS,0
+-40C/4.75V,-40,4.75,load_step,0V9_CORE droop 1->6 A,36.30664062500001,mV,,30,FAIL,0
+-40C/4.75V,-40,4.75,load_step,0V9_CORE recovery to +/-1%,51.26,us,,60,PASS,0
+-40C/4.75V,-40,4.75,load_step,0V9_CORE static load-line shift,2.791015625,mV,,,PASS,0
+-40C/4.75V,-40,4.75,load_step,0V9_CORE droop 1->6 A,36.30664062500001,mV,,30,FAIL,1
+-40C/4.75V,-40,4.75,load_step,0V9_CORE recovery to +/-1%,51.26,us,,60,PASS,1
+-40C/4.75V,-40,4.75,load_step,0V9_CORE static load-line shift,2.791015625,mV,,,PASS,1
+-40C/4.75V,-40,4.75,load_step,0V9_CORE droop 1->6 A,36.30664062500001,mV,,30,FAIL,2
+-40C/4.75V,-40,4.75,load_step,0V9_CORE recovery to +/-1%,51.26,us,,60,PASS,2
+-40C/4.75V,-40,4.75,load_step,0V9_CORE static load-line shift,2.791015625,mV,,,PASS,2
+-40C/4.75V,-40,4.75,regulation,3V3_AUX DC error,-0.26012625454545635,%,-2.0,2.0,PASS,0
+-40C/4.75V,-40,4.75,regulation,1V8_IO DC error,-0.195121366666684,%,-2.0,2.0,PASS,0
+-40C/4.75V,-40,4.75,regulation,0V9_CORE DC error,-0.12348893777778258,%,-1.5,1.5,PASS,0
+-40C/4.75V,-40,4.75,regulation,1V2_DDR DC error,-0.2283313166666634,%,-2.0,2.0,PASS,0
+-40C/4.75V,-40,4.75,regulation,VIN at the board,4.7499943404,V,,,PASS,0
+-40C/4.75V,-40,4.75,brownout,RESET_N assert after VIN < UVLO,7.7157142857142045,us,,50,PASS,0
+-40C/4.75V,-40,4.75,brownout,RESET_N low before any rail < 95%,39.35800000000016,us,0.0,,PASS,0
+-40C/4.75V,-40,4.75,brownout,RESET_N transitions (assert + re-release),2.0,count,2.0,2.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,3V3_AUX overshoot,1.286494184666526,%,,3.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,0
+-40C/5.00V,-40,5.0,power_up,1V8_IO ramp 10-90%,0.5901130434782607,ms,0.3,3.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,1V8_IO overshoot,1.9438163158810227,%,,3.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,1V8_IO settling (+/-2%),0.09054130434782642,ms,,1.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,0
+-40C/5.00V,-40,5.0,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,0V9_CORE overshoot,2.082607180202149,%,,3.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,0V9_CORE settling (+/-2%),0.14981000000000022,ms,,1.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,0
+-40C/5.00V,-40,5.0,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,1V2_DDR overshoot,3.0851952390896047,%,,3.0,FAIL,0
+-40C/5.00V,-40,5.0,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,0
+-40C/5.00V,-40,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,0
+-40C/5.00V,-40,5.0,sequence,rail order,1.0,bool,1.0,,PASS,0
+-40C/5.00V,-40,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.47379418158567793,ms,0.1,,PASS,0
+-40C/5.00V,-40,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478259,ms,0.1,,PASS,0
+-40C/5.00V,-40,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,0
+-40C/5.00V,-40,5.0,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,0
+-40C/5.00V,-40,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,0
+-40C/5.00V,-40,5.0,clock,PLL lock before reset release,7013.25,us,100,,PASS,0
+-40C/5.00V,-40,5.0,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,3V3_AUX overshoot,1.286494184666526,%,,3.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,1
+-40C/5.00V,-40,5.0,power_up,1V8_IO ramp 10-90%,0.5901130434782607,ms,0.3,3.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,1V8_IO overshoot,1.9438163158810227,%,,3.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,1V8_IO settling (+/-2%),0.09054130434782642,ms,,1.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,1
+-40C/5.00V,-40,5.0,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,0V9_CORE overshoot,2.082607180202149,%,,3.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,0V9_CORE settling (+/-2%),0.14981000000000022,ms,,1.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,1
+-40C/5.00V,-40,5.0,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,1V2_DDR overshoot,3.0851952390896047,%,,3.0,FAIL,1
+-40C/5.00V,-40,5.0,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,1
+-40C/5.00V,-40,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,1
+-40C/5.00V,-40,5.0,sequence,rail order,1.0,bool,1.0,,PASS,1
+-40C/5.00V,-40,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.47379418158567793,ms,0.1,,PASS,1
+-40C/5.00V,-40,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478259,ms,0.1,,PASS,1
+-40C/5.00V,-40,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,1
+-40C/5.00V,-40,5.0,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,1
+-40C/5.00V,-40,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,1
+-40C/5.00V,-40,5.0,clock,PLL lock before reset release,7013.25,us,100,,PASS,1
+-40C/5.00V,-40,5.0,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,3V3_AUX overshoot,1.286494184666526,%,,3.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,2
+-40C/5.00V,-40,5.0,power_up,1V8_IO ramp 10-90%,0.5901130434782607,ms,0.3,3.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,1V8_IO overshoot,1.9438163158810227,%,,3.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,1V8_IO settling (+/-2%),0.09054130434782642,ms,,1.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,2
+-40C/5.00V,-40,5.0,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,0V9_CORE overshoot,2.082607180202149,%,,3.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,0V9_CORE settling (+/-2%),0.14981000000000022,ms,,1.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,2
+-40C/5.00V,-40,5.0,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,1V2_DDR overshoot,3.0851952390896047,%,,3.0,FAIL,2
+-40C/5.00V,-40,5.0,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,2
+-40C/5.00V,-40,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,2
+-40C/5.00V,-40,5.0,sequence,rail order,1.0,bool,1.0,,PASS,2
+-40C/5.00V,-40,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.47379418158567793,ms,0.1,,PASS,2
+-40C/5.00V,-40,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478259,ms,0.1,,PASS,2
+-40C/5.00V,-40,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,2
+-40C/5.00V,-40,5.0,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,2
+-40C/5.00V,-40,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,2
+-40C/5.00V,-40,5.0,clock,PLL lock before reset release,7013.25,us,100,,PASS,2
+-40C/5.00V,-40,5.0,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,3V3_AUX overshoot,1.286494184666526,%,,3.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,3
+-40C/5.00V,-40,5.0,power_up,1V8_IO ramp 10-90%,0.5901130434782607,ms,0.3,3.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,1V8_IO overshoot,1.9438163158810227,%,,3.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,1V8_IO settling (+/-2%),0.09054130434782642,ms,,1.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,3
+-40C/5.00V,-40,5.0,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,0V9_CORE overshoot,2.082607180202149,%,,3.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,0V9_CORE settling (+/-2%),0.14981000000000022,ms,,1.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,3
+-40C/5.00V,-40,5.0,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,1V2_DDR overshoot,3.0851952390896047,%,,3.0,FAIL,3
+-40C/5.00V,-40,5.0,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,3
+-40C/5.00V,-40,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,3
+-40C/5.00V,-40,5.0,sequence,rail order,1.0,bool,1.0,,PASS,3
+-40C/5.00V,-40,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.47379418158567793,ms,0.1,,PASS,3
+-40C/5.00V,-40,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478259,ms,0.1,,PASS,3
+-40C/5.00V,-40,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,3
+-40C/5.00V,-40,5.0,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,3
+-40C/5.00V,-40,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,3
+-40C/5.00V,-40,5.0,clock,PLL lock before reset release,7013.25,us,100,,PASS,3
+-40C/5.00V,-40,5.0,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,3V3_AUX overshoot,1.286494184666526,%,,3.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,4
+-40C/5.00V,-40,5.0,power_up,1V8_IO ramp 10-90%,0.5901130434782607,ms,0.3,3.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,1V8_IO overshoot,1.9438163158810227,%,,3.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,1V8_IO settling (+/-2%),0.09054130434782642,ms,,1.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,4
+-40C/5.00V,-40,5.0,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,0V9_CORE overshoot,2.082607180202149,%,,3.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,0V9_CORE settling (+/-2%),0.14981000000000022,ms,,1.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,4
+-40C/5.00V,-40,5.0,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,1V2_DDR overshoot,3.0851952390896047,%,,3.0,FAIL,4
+-40C/5.00V,-40,5.0,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,4
+-40C/5.00V,-40,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,4
+-40C/5.00V,-40,5.0,sequence,rail order,1.0,bool,1.0,,PASS,4
+-40C/5.00V,-40,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.47379418158567793,ms,0.1,,PASS,4
+-40C/5.00V,-40,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5106013043478259,ms,0.1,,PASS,4
+-40C/5.00V,-40,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,4
+-40C/5.00V,-40,5.0,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,4
+-40C/5.00V,-40,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,4
+-40C/5.00V,-40,5.0,clock,PLL lock before reset release,7013.25,us,100,,PASS,4
+-40C/5.00V,-40,5.0,clock,REFCLK frequency error,56.182931625459176,ppm,-100,100,PASS,0
+-40C/5.00V,-40,5.0,clock,REFCLK duty cycle,50.00280914658109,%,45,55,PASS,0
+-40C/5.00V,-40,5.0,clock,REFCLK cycles in window before reset,90.0,count,50,,PASS,0
+-40C/5.00V,-40,5.0,clock,REFCLK period jitter (rms),21.080520268865605,ps,,,PASS,0
+-40C/5.00V,-40,5.0,ripple,3V3_AUX ripple p-p (20 MHz BWL),15.78125,mV,,40,PASS,0
+-40C/5.00V,-40,5.0,ripple,3V3_AUX ripple rms,3.547483083337044,mV,,,PASS,0
+-40C/5.00V,-40,5.0,ripple,1V8_IO ripple p-p (20 MHz BWL),10.351562500000002,mV,,25,PASS,0
+-40C/5.00V,-40,5.0,ripple,1V8_IO ripple rms,2.263032207560715,mV,,,PASS,0
+-40C/5.00V,-40,5.0,ripple,0V9_CORE ripple p-p (20 MHz BWL),10.46875,mV,,12,PASS,0
+-40C/5.00V,-40,5.0,ripple,0V9_CORE ripple rms,2.3450029038132705,mV,,,PASS,0
+-40C/5.00V,-40,5.0,ripple,1V2_DDR ripple p-p (20 MHz BWL),10.8984375,mV,,20,PASS,0
+-40C/5.00V,-40,5.0,ripple,1V2_DDR ripple rms,2.3751794804836,mV,,,PASS,0
+-40C/5.00V,-40,5.0,load_step,0V9_CORE droop 1->6 A,36.394277343750005,mV,,30,FAIL,0
+-40C/5.00V,-40,5.0,load_step,0V9_CORE recovery to +/-1%,52.519999999999996,us,,60,PASS,0
+-40C/5.00V,-40,5.0,load_step,0V9_CORE static load-line shift,2.8786523437500002,mV,,,PASS,0
+-40C/5.00V,-40,5.0,load_step,0V9_CORE droop 1->6 A,36.394277343750005,mV,,30,FAIL,1
+-40C/5.00V,-40,5.0,load_step,0V9_CORE recovery to +/-1%,52.519999999999996,us,,60,PASS,1
+-40C/5.00V,-40,5.0,load_step,0V9_CORE static load-line shift,2.8786523437500002,mV,,,PASS,1
+-40C/5.00V,-40,5.0,load_step,0V9_CORE droop 1->6 A,36.394277343750005,mV,,30,FAIL,2
+-40C/5.00V,-40,5.0,load_step,0V9_CORE recovery to +/-1%,52.519999999999996,us,,60,PASS,2
+-40C/5.00V,-40,5.0,load_step,0V9_CORE static load-line shift,2.8786523437500002,mV,,,PASS,2
+-40C/5.00V,-40,5.0,regulation,3V3_AUX DC error,-0.2603036848484841,%,-2.0,2.0,PASS,0
+-40C/5.00V,-40,5.0,regulation,1V8_IO DC error,-0.1952956888888857,%,-2.0,2.0,PASS,0
+-40C/5.00V,-40,5.0,regulation,0V9_CORE DC error,-0.12382202000000841,%,-1.5,1.5,PASS,0
+-40C/5.00V,-40,5.0,regulation,1V2_DDR DC error,-0.2279229499999924,%,-2.0,2.0,PASS,0
+-40C/5.00V,-40,5.0,regulation,VIN at the board,5.000011186,V,,,PASS,0
+-40C/5.00V,-40,5.0,brownout,RESET_N assert after VIN < UVLO,7.644999999999907,us,,50,PASS,0
+-40C/5.00V,-40,5.0,brownout,RESET_N low before any rail < 95%,39.35800000000016,us,0.0,,PASS,0
+-40C/5.00V,-40,5.0,brownout,RESET_N transitions (assert + re-release),2.0,count,2.0,2.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,3V3_AUX overshoot,1.2959886066935764,%,,3.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,0
+-40C/5.25V,-40,5.25,power_up,1V8_IO ramp 10-90%,0.590086956521739,ms,0.3,3.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,1V8_IO overshoot,1.952598390954572,%,,3.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,1V8_IO settling (+/-2%),0.08982065217391297,ms,,1.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,0
+-40C/5.25V,-40,5.25,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,0V9_CORE overshoot,2.1131056117113953,%,,3.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,0V9_CORE settling (+/-2%),0.14906000000000033,ms,,1.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,0
+-40C/5.25V,-40,5.25,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,1V2_DDR overshoot,3.147838797243654,%,,3.0,FAIL,0
+-40C/5.25V,-40,5.25,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,0
+-40C/5.25V,-40,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,0
+-40C/5.25V,-40,5.25,sequence,rail order,1.0,bool,1.0,,PASS,0
+-40C/5.25V,-40,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.47379092071611273,ms,0.1,,PASS,0
+-40C/5.25V,-40,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5106306521739127,ms,0.1,,PASS,0
+-40C/5.25V,-40,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,0
+-40C/5.25V,-40,5.25,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,0
+-40C/5.25V,-40,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,0
+-40C/5.25V,-40,5.25,clock,PLL lock before reset release,7013.25,us,100,,PASS,0
+-40C/5.25V,-40,5.25,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,3V3_AUX overshoot,1.2959886066935764,%,,3.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,1
+-40C/5.25V,-40,5.25,power_up,1V8_IO ramp 10-90%,0.590086956521739,ms,0.3,3.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,1V8_IO overshoot,1.952598390954572,%,,3.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,1V8_IO settling (+/-2%),0.08982065217391297,ms,,1.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,1
+-40C/5.25V,-40,5.25,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,0V9_CORE overshoot,2.1131056117113953,%,,3.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,0V9_CORE settling (+/-2%),0.14906000000000033,ms,,1.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,1
+-40C/5.25V,-40,5.25,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,1V2_DDR overshoot,3.147838797243654,%,,3.0,FAIL,1
+-40C/5.25V,-40,5.25,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,1
+-40C/5.25V,-40,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,1
+-40C/5.25V,-40,5.25,sequence,rail order,1.0,bool,1.0,,PASS,1
+-40C/5.25V,-40,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.47379092071611273,ms,0.1,,PASS,1
+-40C/5.25V,-40,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5106306521739127,ms,0.1,,PASS,1
+-40C/5.25V,-40,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,1
+-40C/5.25V,-40,5.25,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,1
+-40C/5.25V,-40,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,1
+-40C/5.25V,-40,5.25,clock,PLL lock before reset release,7013.25,us,100,,PASS,1
+-40C/5.25V,-40,5.25,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,3V3_AUX overshoot,1.2959886066935764,%,,3.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,2
+-40C/5.25V,-40,5.25,power_up,1V8_IO ramp 10-90%,0.590086956521739,ms,0.3,3.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,1V8_IO overshoot,1.952598390954572,%,,3.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,1V8_IO settling (+/-2%),0.08982065217391297,ms,,1.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,2
+-40C/5.25V,-40,5.25,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,0V9_CORE overshoot,2.1131056117113953,%,,3.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,0V9_CORE settling (+/-2%),0.14906000000000033,ms,,1.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,2
+-40C/5.25V,-40,5.25,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,1V2_DDR overshoot,3.147838797243654,%,,3.0,FAIL,2
+-40C/5.25V,-40,5.25,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,2
+-40C/5.25V,-40,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,2
+-40C/5.25V,-40,5.25,sequence,rail order,1.0,bool,1.0,,PASS,2
+-40C/5.25V,-40,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.47379092071611273,ms,0.1,,PASS,2
+-40C/5.25V,-40,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5106306521739127,ms,0.1,,PASS,2
+-40C/5.25V,-40,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,2
+-40C/5.25V,-40,5.25,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,2
+-40C/5.25V,-40,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,2
+-40C/5.25V,-40,5.25,clock,PLL lock before reset release,7013.25,us,100,,PASS,2
+-40C/5.25V,-40,5.25,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,3V3_AUX overshoot,1.2959886066935764,%,,3.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,3
+-40C/5.25V,-40,5.25,power_up,1V8_IO ramp 10-90%,0.590086956521739,ms,0.3,3.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,1V8_IO overshoot,1.952598390954572,%,,3.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,1V8_IO settling (+/-2%),0.08982065217391297,ms,,1.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,3
+-40C/5.25V,-40,5.25,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,0V9_CORE overshoot,2.1131056117113953,%,,3.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,0V9_CORE settling (+/-2%),0.14906000000000033,ms,,1.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,3
+-40C/5.25V,-40,5.25,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,1V2_DDR overshoot,3.147838797243654,%,,3.0,FAIL,3
+-40C/5.25V,-40,5.25,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,3
+-40C/5.25V,-40,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,3
+-40C/5.25V,-40,5.25,sequence,rail order,1.0,bool,1.0,,PASS,3
+-40C/5.25V,-40,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.47379092071611273,ms,0.1,,PASS,3
+-40C/5.25V,-40,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5106306521739127,ms,0.1,,PASS,3
+-40C/5.25V,-40,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,3
+-40C/5.25V,-40,5.25,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,3
+-40C/5.25V,-40,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,3
+-40C/5.25V,-40,5.25,clock,PLL lock before reset release,7013.25,us,100,,PASS,3
+-40C/5.25V,-40,5.25,power_up,3V3_AUX ramp 10-90%,0.7376139705882351,ms,0.3,3.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,3V3_AUX overshoot,1.2959886066935764,%,,3.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,3V3_AUX settling (+/-2%),0.11119852941176471,ms,,1.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,4
+-40C/5.25V,-40,5.25,power_up,1V8_IO ramp 10-90%,0.590086956521739,ms,0.3,3.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,1V8_IO overshoot,1.952598390954572,%,,3.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,1V8_IO settling (+/-2%),0.08982065217391297,ms,,1.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,4
+-40C/5.25V,-40,5.25,power_up,0V9_CORE ramp 10-90%,0.8851300000000004,ms,0.5,3.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,0V9_CORE overshoot,2.1131056117113953,%,,3.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,0V9_CORE settling (+/-2%),0.14906000000000033,ms,,1.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,4
+-40C/5.25V,-40,5.25,power_up,1V2_DDR ramp 10-90%,0.44255192307692326,ms,0.3,3.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,1V2_DDR overshoot,3.147838797243654,%,,3.0,FAIL,4
+-40C/5.25V,-40,5.25,power_up,1V2_DDR settling (+/-2%),0.10648846153846117,ms,,1.0,PASS,4
+-40C/5.25V,-40,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,4
+-40C/5.25V,-40,5.25,sequence,rail order,1.0,bool,1.0,,PASS,4
+-40C/5.25V,-40,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.47379092071611273,ms,0.1,,PASS,4
+-40C/5.25V,-40,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5106306521739127,ms,0.1,,PASS,4
+-40C/5.25V,-40,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.3552696153846157,ms,0.1,,PASS,4
+-40C/5.25V,-40,5.25,reset,RESET_N release after last PG,4.999863461538461,ms,4.0,10.0,PASS,4
+-40C/5.25V,-40,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,4
+-40C/5.25V,-40,5.25,clock,PLL lock before reset release,7013.25,us,100,,PASS,4
+-40C/5.25V,-40,5.25,clock,REFCLK frequency error,56.182931625459176,ppm,-100,100,PASS,0
+-40C/5.25V,-40,5.25,clock,REFCLK duty cycle,50.00280914658109,%,45,55,PASS,0
+-40C/5.25V,-40,5.25,clock,REFCLK cycles in window before reset,90.0,count,50,,PASS,0
+-40C/5.25V,-40,5.25,clock,REFCLK period jitter (rms),21.080520268865605,ps,,,PASS,0
+-40C/5.25V,-40,5.25,ripple,3V3_AUX ripple p-p (20 MHz BWL),15.9765625,mV,,40,PASS,0
+-40C/5.25V,-40,5.25,ripple,3V3_AUX ripple rms,3.5491892036351813,mV,,,PASS,0
+-40C/5.25V,-40,5.25,ripple,1V8_IO ripple p-p (20 MHz BWL),10.195312500000002,mV,,25,PASS,0
+-40C/5.25V,-40,5.25,ripple,1V8_IO ripple rms,2.2683686903781033,mV,,,PASS,0
+-40C/5.25V,-40,5.25,ripple,0V9_CORE ripple p-p (20 MHz BWL),10.46875,mV,,12,PASS,0
+-40C/5.25V,-40,5.25,ripple,0V9_CORE ripple rms,2.3325307116998046,mV,,,PASS,0
+-40C/5.25V,-40,5.25,ripple,1V2_DDR ripple p-p (20 MHz BWL),10.8984375,mV,,20,PASS,0
+-40C/5.25V,-40,5.25,ripple,1V2_DDR ripple rms,2.36959290746404,mV,,,PASS,0
+-40C/5.25V,-40,5.25,load_step,0V9_CORE droop 1->6 A,35.60365234375,mV,,30,FAIL,0
+-40C/5.25V,-40,5.25,load_step,0V9_CORE recovery to +/-1%,51.29,us,,60,PASS,0
+-40C/5.25V,-40,5.25,load_step,0V9_CORE static load-line shift,2.7911523437500003,mV,,,PASS,0
+-40C/5.25V,-40,5.25,load_step,0V9_CORE droop 1->6 A,35.60365234375,mV,,30,FAIL,1
+-40C/5.25V,-40,5.25,load_step,0V9_CORE recovery to +/-1%,51.29,us,,60,PASS,1
+-40C/5.25V,-40,5.25,load_step,0V9_CORE static load-line shift,2.7911523437500003,mV,,,PASS,1
+-40C/5.25V,-40,5.25,load_step,0V9_CORE droop 1->6 A,35.60365234375,mV,,30,FAIL,2
+-40C/5.25V,-40,5.25,load_step,0V9_CORE recovery to +/-1%,51.29,us,,60,PASS,2
+-40C/5.25V,-40,5.25,load_step,0V9_CORE static load-line shift,2.7911523437500003,mV,,,PASS,2
+-40C/5.25V,-40,5.25,regulation,3V3_AUX DC error,-0.25983908484848994,%,-2.0,2.0,PASS,0
+-40C/5.25V,-40,5.25,regulation,1V8_IO DC error,-0.19539671111111767,%,-2.0,2.0,PASS,0
+-40C/5.25V,-40,5.25,regulation,0V9_CORE DC error,-0.12289733777778311,%,-1.5,1.5,PASS,0
+-40C/5.25V,-40,5.25,regulation,1V2_DDR DC error,-0.22762496666665077,%,-2.0,2.0,PASS,0
+-40C/5.25V,-40,5.25,regulation,VIN at the board,5.249997517,V,,,PASS,0
+-40C/5.25V,-40,5.25,brownout,RESET_N assert after VIN < UVLO,7.589999999999897,us,,50,PASS,0
+-40C/5.25V,-40,5.25,brownout,RESET_N low before any rail < 95%,39.35800000000016,us,0.0,,PASS,0
+-40C/5.25V,-40,5.25,brownout,RESET_N transitions (assert + re-release),2.0,count,2.0,2.0,PASS,0
++25C/4.75V,25,4.75,power_up,3V3_AUX ramp 10-90%,0.7999312500000001,ms,0.3,3.0,PASS,0
++25C/4.75V,25,4.75,power_up,3V3_AUX overshoot,0.7954922108054392,%,,3.0,PASS,0
++25C/4.75V,25,4.75,power_up,3V3_AUX settling (+/-2%),0.11905781250000011,ms,,1.0,PASS,0
++25C/4.75V,25,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,0
++25C/4.75V,25,4.75,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,0
++25C/4.75V,25,4.75,power_up,1V8_IO overshoot,1.2326388888889273,%,,3.0,PASS,0
++25C/4.75V,25,4.75,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,0
++25C/4.75V,25,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,0
++25C/4.75V,25,4.75,power_up,0V9_CORE ramp 10-90%,0.9600864285714281,ms,0.5,3.0,PASS,0
++25C/4.75V,25,4.75,power_up,0V9_CORE overshoot,1.3583890287301679,%,,3.0,PASS,0
++25C/4.75V,25,4.75,power_up,0V9_CORE settling (+/-2%),0.09665357142857149,ms,,1.0,PASS,0
++25C/4.75V,25,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,0
++25C/4.75V,25,4.75,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,0
++25C/4.75V,25,4.75,power_up,1V2_DDR overshoot,1.9531249999999813,%,,3.0,PASS,0
++25C/4.75V,25,4.75,power_up,1V2_DDR settling (+/-2%),0.07650000000000018,ms,,1.0,PASS,0
++25C/4.75V,25,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,0
++25C/4.75V,25,4.75,sequence,rail order,1.0,bool,1.0,,PASS,0
++25C/4.75V,25,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4800578124999999,ms,0.1,,PASS,0
++25C/4.75V,25,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.52001,ms,0.1,,PASS,0
++25C/4.75V,25,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.35990357142857193,ms,0.1,,PASS,0
++25C/4.75V,25,4.75,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,0
++25C/4.75V,25,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,0
++25C/4.75V,25,4.75,clock,PLL lock before reset release,7140.0,us,100,,PASS,0
++25C/4.75V,25,4.75,power_up,3V3_AUX ramp 10-90%,0.7999312500000001,ms,0.3,3.0,PASS,1
++25C/4.75V,25,4.75,power_up,3V3_AUX overshoot,0.7954922108054392,%,,3.0,PASS,1
++25C/4.75V,25,4.75,power_up,3V3_AUX settling (+/-2%),0.11905781250000011,ms,,1.0,PASS,1
++25C/4.75V,25,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,1
++25C/4.75V,25,4.75,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,1
++25C/4.75V,25,4.75,power_up,1V8_IO overshoot,1.2326388888889273,%,,3.0,PASS,1
++25C/4.75V,25,4.75,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,1
++25C/4.75V,25,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,1
++25C/4.75V,25,4.75,power_up,0V9_CORE ramp 10-90%,0.9600864285714281,ms,0.5,3.0,PASS,1
++25C/4.75V,25,4.75,power_up,0V9_CORE overshoot,1.3583890287301679,%,,3.0,PASS,1
++25C/4.75V,25,4.75,power_up,0V9_CORE settling (+/-2%),0.09665357142857149,ms,,1.0,PASS,1
++25C/4.75V,25,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,1
++25C/4.75V,25,4.75,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,1
++25C/4.75V,25,4.75,power_up,1V2_DDR overshoot,1.9531249999999813,%,,3.0,PASS,1
++25C/4.75V,25,4.75,power_up,1V2_DDR settling (+/-2%),0.07650000000000018,ms,,1.0,PASS,1
++25C/4.75V,25,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,1
++25C/4.75V,25,4.75,sequence,rail order,1.0,bool,1.0,,PASS,1
++25C/4.75V,25,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4800578124999999,ms,0.1,,PASS,1
++25C/4.75V,25,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.52001,ms,0.1,,PASS,1
++25C/4.75V,25,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.35990357142857193,ms,0.1,,PASS,1
++25C/4.75V,25,4.75,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,1
++25C/4.75V,25,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,1
++25C/4.75V,25,4.75,clock,PLL lock before reset release,7140.0,us,100,,PASS,1
++25C/4.75V,25,4.75,power_up,3V3_AUX ramp 10-90%,0.7999312500000001,ms,0.3,3.0,PASS,2
++25C/4.75V,25,4.75,power_up,3V3_AUX overshoot,0.7954922108054392,%,,3.0,PASS,2
++25C/4.75V,25,4.75,power_up,3V3_AUX settling (+/-2%),0.11905781250000011,ms,,1.0,PASS,2
++25C/4.75V,25,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,2
++25C/4.75V,25,4.75,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,2
++25C/4.75V,25,4.75,power_up,1V8_IO overshoot,1.2326388888889273,%,,3.0,PASS,2
++25C/4.75V,25,4.75,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,2
++25C/4.75V,25,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,2
++25C/4.75V,25,4.75,power_up,0V9_CORE ramp 10-90%,0.9600864285714281,ms,0.5,3.0,PASS,2
++25C/4.75V,25,4.75,power_up,0V9_CORE overshoot,1.3583890287301679,%,,3.0,PASS,2
++25C/4.75V,25,4.75,power_up,0V9_CORE settling (+/-2%),0.09665357142857149,ms,,1.0,PASS,2
++25C/4.75V,25,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,2
++25C/4.75V,25,4.75,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,2
++25C/4.75V,25,4.75,power_up,1V2_DDR overshoot,1.9531249999999813,%,,3.0,PASS,2
++25C/4.75V,25,4.75,power_up,1V2_DDR settling (+/-2%),0.07650000000000018,ms,,1.0,PASS,2
++25C/4.75V,25,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,2
++25C/4.75V,25,4.75,sequence,rail order,1.0,bool,1.0,,PASS,2
++25C/4.75V,25,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4800578124999999,ms,0.1,,PASS,2
++25C/4.75V,25,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.52001,ms,0.1,,PASS,2
++25C/4.75V,25,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.35990357142857193,ms,0.1,,PASS,2
++25C/4.75V,25,4.75,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,2
++25C/4.75V,25,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,2
++25C/4.75V,25,4.75,clock,PLL lock before reset release,7140.0,us,100,,PASS,2
++25C/4.75V,25,4.75,power_up,3V3_AUX ramp 10-90%,0.7999312500000001,ms,0.3,3.0,PASS,3
++25C/4.75V,25,4.75,power_up,3V3_AUX overshoot,0.7954922108054392,%,,3.0,PASS,3
++25C/4.75V,25,4.75,power_up,3V3_AUX settling (+/-2%),0.11905781250000011,ms,,1.0,PASS,3
++25C/4.75V,25,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,3
++25C/4.75V,25,4.75,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,3
++25C/4.75V,25,4.75,power_up,1V8_IO overshoot,1.2326388888889273,%,,3.0,PASS,3
++25C/4.75V,25,4.75,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,3
++25C/4.75V,25,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,3
++25C/4.75V,25,4.75,power_up,0V9_CORE ramp 10-90%,0.9600864285714281,ms,0.5,3.0,PASS,3
++25C/4.75V,25,4.75,power_up,0V9_CORE overshoot,1.3583890287301679,%,,3.0,PASS,3
++25C/4.75V,25,4.75,power_up,0V9_CORE settling (+/-2%),0.09665357142857149,ms,,1.0,PASS,3
++25C/4.75V,25,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,3
++25C/4.75V,25,4.75,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,3
++25C/4.75V,25,4.75,power_up,1V2_DDR overshoot,1.9531249999999813,%,,3.0,PASS,3
++25C/4.75V,25,4.75,power_up,1V2_DDR settling (+/-2%),0.07650000000000018,ms,,1.0,PASS,3
++25C/4.75V,25,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,3
++25C/4.75V,25,4.75,sequence,rail order,1.0,bool,1.0,,PASS,3
++25C/4.75V,25,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4800578124999999,ms,0.1,,PASS,3
++25C/4.75V,25,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.52001,ms,0.1,,PASS,3
++25C/4.75V,25,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.35990357142857193,ms,0.1,,PASS,3
++25C/4.75V,25,4.75,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,3
++25C/4.75V,25,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,3
++25C/4.75V,25,4.75,clock,PLL lock before reset release,7140.0,us,100,,PASS,3
++25C/4.75V,25,4.75,power_up,3V3_AUX ramp 10-90%,0.7999312500000001,ms,0.3,3.0,PASS,4
++25C/4.75V,25,4.75,power_up,3V3_AUX overshoot,0.7954922108054392,%,,3.0,PASS,4
++25C/4.75V,25,4.75,power_up,3V3_AUX settling (+/-2%),0.11905781250000011,ms,,1.0,PASS,4
++25C/4.75V,25,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,4
++25C/4.75V,25,4.75,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,4
++25C/4.75V,25,4.75,power_up,1V8_IO overshoot,1.2326388888889273,%,,3.0,PASS,4
++25C/4.75V,25,4.75,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,4
++25C/4.75V,25,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,4
++25C/4.75V,25,4.75,power_up,0V9_CORE ramp 10-90%,0.9600864285714281,ms,0.5,3.0,PASS,4
++25C/4.75V,25,4.75,power_up,0V9_CORE overshoot,1.3583890287301679,%,,3.0,PASS,4
++25C/4.75V,25,4.75,power_up,0V9_CORE settling (+/-2%),0.09665357142857149,ms,,1.0,PASS,4
++25C/4.75V,25,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,4
++25C/4.75V,25,4.75,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,4
++25C/4.75V,25,4.75,power_up,1V2_DDR overshoot,1.9531249999999813,%,,3.0,PASS,4
++25C/4.75V,25,4.75,power_up,1V2_DDR settling (+/-2%),0.07650000000000018,ms,,1.0,PASS,4
++25C/4.75V,25,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,4
++25C/4.75V,25,4.75,sequence,rail order,1.0,bool,1.0,,PASS,4
++25C/4.75V,25,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4800578124999999,ms,0.1,,PASS,4
++25C/4.75V,25,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.52001,ms,0.1,,PASS,4
++25C/4.75V,25,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.35990357142857193,ms,0.1,,PASS,4
++25C/4.75V,25,4.75,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,4
++25C/4.75V,25,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,4
++25C/4.75V,25,4.75,clock,PLL lock before reset release,7140.0,us,100,,PASS,4
++25C/4.75V,25,4.75,clock,REFCLK frequency error,0.0,ppm,-100,100,PASS,0
++25C/4.75V,25,4.75,clock,REFCLK duty cycle,49.99999999999978,%,45,55,PASS,0
++25C/4.75V,25,4.75,clock,REFCLK cycles in window before reset,89.0,count,50,,PASS,0
++25C/4.75V,25,4.75,clock,REFCLK period jitter (rms),2.590733712134878e-10,ps,,,PASS,0
++25C/4.75V,25,4.75,ripple,3V3_AUX ripple p-p (20 MHz BWL),9.8046875,mV,,40,PASS,0
++25C/4.75V,25,4.75,ripple,3V3_AUX ripple rms,2.151558652537998,mV,,,PASS,0
++25C/4.75V,25,4.75,ripple,1V8_IO ripple p-p (20 MHz BWL),6.3671875,mV,,25,PASS,0
++25C/4.75V,25,4.75,ripple,1V8_IO ripple rms,1.371455526354716,mV,,,PASS,0
++25C/4.75V,25,4.75,ripple,0V9_CORE ripple p-p (20 MHz BWL),6.640625000000001,mV,,12,PASS,0
++25C/4.75V,25,4.75,ripple,0V9_CORE ripple rms,1.4161642883154808,mV,,,PASS,0
++25C/4.75V,25,4.75,ripple,1V2_DDR ripple p-p (20 MHz BWL),6.4453125,mV,,20,PASS,0
++25C/4.75V,25,4.75,ripple,1V2_DDR ripple rms,1.4355868932347298,mV,,,PASS,0
++25C/4.75V,25,4.75,load_step,0V9_CORE droop 1->6 A,27.47140625,mV,,30,PASS,0
++25C/4.75V,25,4.75,load_step,0V9_CORE recovery to +/-1%,15.65,us,,60,PASS,0
++25C/4.75V,25,4.75,load_step,0V9_CORE static load-line shift,2.9401562500000002,mV,,,PASS,0
++25C/4.75V,25,4.75,load_step,0V9_CORE droop 1->6 A,27.47140625,mV,,30,PASS,1
++25C/4.75V,25,4.75,load_step,0V9_CORE recovery to +/-1%,15.65,us,,60,PASS,1
++25C/4.75V,25,4.75,load_step,0V9_CORE static load-line shift,2.9401562500000002,mV,,,PASS,1
++25C/4.75V,25,4.75,load_step,0V9_CORE droop 1->6 A,27.47140625,mV,,30,PASS,2
++25C/4.75V,25,4.75,load_step,0V9_CORE recovery to +/-1%,15.65,us,,60,PASS,2
++25C/4.75V,25,4.75,load_step,0V9_CORE static load-line shift,2.9401562500000002,mV,,,PASS,2
++25C/4.75V,25,4.75,regulation,3V3_AUX DC error,-2.2496969698249103e-05,%,-2.0,2.0,PASS,0
++25C/4.75V,25,4.75,regulation,1V8_IO DC error,-0.0001777888888776502,%,-2.0,2.0,PASS,0
++25C/4.75V,25,4.75,regulation,0V9_CORE DC error,0.26653940000000986,%,-1.5,1.5,PASS,0
++25C/4.75V,25,4.75,regulation,1V2_DDR DC error,3.3516666686495e-05,%,-2.0,2.0,PASS,0
++25C/4.75V,25,4.75,regulation,VIN at the board,4.7499998448,V,,,PASS,0
++25C/4.75V,25,4.75,brownout,RESET_N assert after VIN < UVLO,7.7157142857142045,us,,50,PASS,0
++25C/4.75V,25,4.75,brownout,RESET_N low before any rail < 95%,42.735000000000106,us,0.0,,PASS,0
++25C/4.75V,25,4.75,brownout,RESET_N transitions (assert + re-release),2.0,count,2.0,2.0,PASS,0
++25C/5.00V,25,5.0,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,0
++25C/5.00V,25,5.0,power_up,3V3_AUX overshoot,0.8096590909091489,%,,3.0,PASS,0
++25C/5.00V,25,5.0,power_up,3V3_AUX settling (+/-2%),0.1190156250000002,ms,,1.0,PASS,0
++25C/5.00V,25,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,0
++25C/5.00V,25,5.0,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,0
++25C/5.00V,25,5.0,power_up,1V8_IO overshoot,1.2673611111111305,%,,3.0,PASS,0
++25C/5.00V,25,5.0,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,0
++25C/5.00V,25,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,0
++25C/5.00V,25,5.0,power_up,0V9_CORE ramp 10-90%,0.960043214285714,ms,0.5,3.0,PASS,0
++25C/5.00V,25,5.0,power_up,0V9_CORE overshoot,1.436569593333636,%,,3.0,PASS,0
++25C/5.00V,25,5.0,power_up,0V9_CORE settling (+/-2%),0.09670178571428556,ms,,1.0,PASS,0
++25C/5.00V,25,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,0
++25C/5.00V,25,5.0,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,0
++25C/5.00V,25,5.0,power_up,1V2_DDR overshoot,2.036458333333287,%,,3.0,PASS,0
++25C/5.00V,25,5.0,power_up,1V2_DDR settling (+/-2%),0.10275000000000041,ms,,1.0,PASS,0
++25C/5.00V,25,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,0
++25C/5.00V,25,5.0,sequence,rail order,1.0,bool,1.0,,PASS,0
++25C/5.00V,25,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.48001562499999995,ms,0.1,,PASS,0
++25C/5.00V,25,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.520005,ms,0.1,,PASS,0
++25C/5.00V,25,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.359951785714286,ms,0.1,,PASS,0
++25C/5.00V,25,5.0,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,0
++25C/5.00V,25,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,0
++25C/5.00V,25,5.0,clock,PLL lock before reset release,7140.0,us,100,,PASS,0
++25C/5.00V,25,5.0,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,1
++25C/5.00V,25,5.0,power_up,3V3_AUX overshoot,0.8096590909091489,%,,3.0,PASS,1
++25C/5.00V,25,5.0,power_up,3V3_AUX settling (+/-2%),0.1190156250000002,ms,,1.0,PASS,1
++25C/5.00V,25,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,1
++25C/5.00V,25,5.0,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,1
++25C/5.00V,25,5.0,power_up,1V8_IO overshoot,1.2673611111111305,%,,3.0,PASS,1
++25C/5.00V,25,5.0,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,1
++25C/5.00V,25,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,1
++25C/5.00V,25,5.0,power_up,0V9_CORE ramp 10-90%,0.960043214285714,ms,0.5,3.0,PASS,1
++25C/5.00V,25,5.0,power_up,0V9_CORE overshoot,1.436569593333636,%,,3.0,PASS,1
++25C/5.00V,25,5.0,power_up,0V9_CORE settling (+/-2%),0.09670178571428556,ms,,1.0,PASS,1
++25C/5.00V,25,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,1
++25C/5.00V,25,5.0,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,1
++25C/5.00V,25,5.0,power_up,1V2_DDR overshoot,2.036458333333287,%,,3.0,PASS,1
++25C/5.00V,25,5.0,power_up,1V2_DDR settling (+/-2%),0.10275000000000041,ms,,1.0,PASS,1
++25C/5.00V,25,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,1
++25C/5.00V,25,5.0,sequence,rail order,1.0,bool,1.0,,PASS,1
++25C/5.00V,25,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.48001562499999995,ms,0.1,,PASS,1
++25C/5.00V,25,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.520005,ms,0.1,,PASS,1
++25C/5.00V,25,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.359951785714286,ms,0.1,,PASS,1
++25C/5.00V,25,5.0,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,1
++25C/5.00V,25,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,1
++25C/5.00V,25,5.0,clock,PLL lock before reset release,7140.0,us,100,,PASS,1
++25C/5.00V,25,5.0,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,2
++25C/5.00V,25,5.0,power_up,3V3_AUX overshoot,0.8096590909091489,%,,3.0,PASS,2
++25C/5.00V,25,5.0,power_up,3V3_AUX settling (+/-2%),0.1190156250000002,ms,,1.0,PASS,2
++25C/5.00V,25,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,2
++25C/5.00V,25,5.0,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,2
++25C/5.00V,25,5.0,power_up,1V8_IO overshoot,1.2673611111111305,%,,3.0,PASS,2
++25C/5.00V,25,5.0,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,2
++25C/5.00V,25,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,2
++25C/5.00V,25,5.0,power_up,0V9_CORE ramp 10-90%,0.960043214285714,ms,0.5,3.0,PASS,2
++25C/5.00V,25,5.0,power_up,0V9_CORE overshoot,1.436569593333636,%,,3.0,PASS,2
++25C/5.00V,25,5.0,power_up,0V9_CORE settling (+/-2%),0.09670178571428556,ms,,1.0,PASS,2
++25C/5.00V,25,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,2
++25C/5.00V,25,5.0,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,2
++25C/5.00V,25,5.0,power_up,1V2_DDR overshoot,2.036458333333287,%,,3.0,PASS,2
++25C/5.00V,25,5.0,power_up,1V2_DDR settling (+/-2%),0.10275000000000041,ms,,1.0,PASS,2
++25C/5.00V,25,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,2
++25C/5.00V,25,5.0,sequence,rail order,1.0,bool,1.0,,PASS,2
++25C/5.00V,25,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.48001562499999995,ms,0.1,,PASS,2
++25C/5.00V,25,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.520005,ms,0.1,,PASS,2
++25C/5.00V,25,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.359951785714286,ms,0.1,,PASS,2
++25C/5.00V,25,5.0,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,2
++25C/5.00V,25,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,2
++25C/5.00V,25,5.0,clock,PLL lock before reset release,7140.0,us,100,,PASS,2
++25C/5.00V,25,5.0,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,3
++25C/5.00V,25,5.0,power_up,3V3_AUX overshoot,0.8096590909091489,%,,3.0,PASS,3
++25C/5.00V,25,5.0,power_up,3V3_AUX settling (+/-2%),0.1190156250000002,ms,,1.0,PASS,3
++25C/5.00V,25,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,3
++25C/5.00V,25,5.0,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,3
++25C/5.00V,25,5.0,power_up,1V8_IO overshoot,1.2673611111111305,%,,3.0,PASS,3
++25C/5.00V,25,5.0,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,3
++25C/5.00V,25,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,3
++25C/5.00V,25,5.0,power_up,0V9_CORE ramp 10-90%,0.960043214285714,ms,0.5,3.0,PASS,3
++25C/5.00V,25,5.0,power_up,0V9_CORE overshoot,1.436569593333636,%,,3.0,PASS,3
++25C/5.00V,25,5.0,power_up,0V9_CORE settling (+/-2%),0.09670178571428556,ms,,1.0,PASS,3
++25C/5.00V,25,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,3
++25C/5.00V,25,5.0,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,3
++25C/5.00V,25,5.0,power_up,1V2_DDR overshoot,2.036458333333287,%,,3.0,PASS,3
++25C/5.00V,25,5.0,power_up,1V2_DDR settling (+/-2%),0.10275000000000041,ms,,1.0,PASS,3
++25C/5.00V,25,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,3
++25C/5.00V,25,5.0,sequence,rail order,1.0,bool,1.0,,PASS,3
++25C/5.00V,25,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.48001562499999995,ms,0.1,,PASS,3
++25C/5.00V,25,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.520005,ms,0.1,,PASS,3
++25C/5.00V,25,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.359951785714286,ms,0.1,,PASS,3
++25C/5.00V,25,5.0,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,3
++25C/5.00V,25,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,3
++25C/5.00V,25,5.0,clock,PLL lock before reset release,7140.0,us,100,,PASS,3
++25C/5.00V,25,5.0,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,4
++25C/5.00V,25,5.0,power_up,3V3_AUX overshoot,0.8096590909091489,%,,3.0,PASS,4
++25C/5.00V,25,5.0,power_up,3V3_AUX settling (+/-2%),0.1190156250000002,ms,,1.0,PASS,4
++25C/5.00V,25,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,4
++25C/5.00V,25,5.0,power_up,1V8_IO ramp 10-90%,0.6400000000000003,ms,0.3,3.0,PASS,4
++25C/5.00V,25,5.0,power_up,1V8_IO overshoot,1.2673611111111305,%,,3.0,PASS,4
++25C/5.00V,25,5.0,power_up,1V8_IO settling (+/-2%),0.09699999999999986,ms,,1.0,PASS,4
++25C/5.00V,25,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,4
++25C/5.00V,25,5.0,power_up,0V9_CORE ramp 10-90%,0.960043214285714,ms,0.5,3.0,PASS,4
++25C/5.00V,25,5.0,power_up,0V9_CORE overshoot,1.436569593333636,%,,3.0,PASS,4
++25C/5.00V,25,5.0,power_up,0V9_CORE settling (+/-2%),0.09670178571428556,ms,,1.0,PASS,4
++25C/5.00V,25,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,4
++25C/5.00V,25,5.0,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,4
++25C/5.00V,25,5.0,power_up,1V2_DDR overshoot,2.036458333333287,%,,3.0,PASS,4
++25C/5.00V,25,5.0,power_up,1V2_DDR settling (+/-2%),0.10275000000000041,ms,,1.0,PASS,4
++25C/5.00V,25,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,4
++25C/5.00V,25,5.0,sequence,rail order,1.0,bool,1.0,,PASS,4
++25C/5.00V,25,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.48001562499999995,ms,0.1,,PASS,4
++25C/5.00V,25,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.520005,ms,0.1,,PASS,4
++25C/5.00V,25,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.359951785714286,ms,0.1,,PASS,4
++25C/5.00V,25,5.0,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,4
++25C/5.00V,25,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,4
++25C/5.00V,25,5.0,clock,PLL lock before reset release,7140.0,us,100,,PASS,4
++25C/5.00V,25,5.0,clock,REFCLK frequency error,0.0,ppm,-100,100,PASS,0
++25C/5.00V,25,5.0,clock,REFCLK duty cycle,49.99999999999978,%,45,55,PASS,0
++25C/5.00V,25,5.0,clock,REFCLK cycles in window before reset,89.0,count,50,,PASS,0
++25C/5.00V,25,5.0,clock,REFCLK period jitter (rms),2.590733712134878e-10,ps,,,PASS,0
++25C/5.00V,25,5.0,ripple,3V3_AUX ripple p-p (20 MHz BWL),9.609375,mV,,40,PASS,0
++25C/5.00V,25,5.0,ripple,3V3_AUX ripple rms,2.1507951366517495,mV,,,PASS,0
++25C/5.00V,25,5.0,ripple,"3V3_AUX ripple p-p, full bandwidth (method check)",24.84375,mV,,,PASS,0
++25C/5.00V,25,5.0,ripple,1V8_IO ripple p-p (20 MHz BWL),6.2890625,mV,,25,PASS,0
++25C/5.00V,25,5.0,ripple,1V8_IO ripple rms,1.3719235477778147,mV,,,PASS,0
++25C/5.00V,25,5.0,ripple,"1V8_IO ripple p-p, full bandwidth (method check)",15.0,mV,,,PASS,0
++25C/5.00V,25,5.0,ripple,0V9_CORE ripple p-p (20 MHz BWL),6.484375000000001,mV,,12,PASS,0
++25C/5.00V,25,5.0,ripple,0V9_CORE ripple rms,1.4157087753076203,mV,,,PASS,0
++25C/5.00V,25,5.0,ripple,"0V9_CORE ripple p-p, full bandwidth (method check)",14.5703125,mV,,,PASS,0
++25C/5.00V,25,5.0,ripple,1V2_DDR ripple p-p (20 MHz BWL),6.484375000000001,mV,,20,PASS,0
++25C/5.00V,25,5.0,ripple,1V2_DDR ripple rms,1.4396618831620116,mV,,,PASS,0
++25C/5.00V,25,5.0,ripple,"1V2_DDR ripple p-p, full bandwidth (method check)",15.0390625,mV,,,PASS,0
++25C/5.00V,25,5.0,load_step,0V9_CORE droop 1->6 A,27.228125000000002,mV,,30,PASS,0
++25C/5.00V,25,5.0,load_step,0V9_CORE recovery to +/-1%,15.629999999999997,us,,60,PASS,0
++25C/5.00V,25,5.0,load_step,0V9_CORE static load-line shift,2.931250000000001,mV,,,PASS,0
++25C/5.00V,25,5.0,load_step,0V9_CORE droop 1->6 A,27.228125000000002,mV,,30,PASS,1
++25C/5.00V,25,5.0,load_step,0V9_CORE recovery to +/-1%,15.629999999999997,us,,60,PASS,1
++25C/5.00V,25,5.0,load_step,0V9_CORE static load-line shift,2.931250000000001,mV,,,PASS,1
++25C/5.00V,25,5.0,load_step,0V9_CORE droop 1->6 A,27.228125000000002,mV,,30,PASS,2
++25C/5.00V,25,5.0,load_step,0V9_CORE recovery to +/-1%,15.629999999999997,us,,60,PASS,2
++25C/5.00V,25,5.0,load_step,0V9_CORE static load-line shift,2.931250000000001,mV,,,PASS,2
++25C/5.00V,25,5.0,regulation,3V3_AUX DC error,-9.130303029181164e-05,%,-2.0,2.0,PASS,0
++25C/5.00V,25,5.0,regulation,1V8_IO DC error,-7.10888888866279e-05,%,-2.0,2.0,PASS,0
++25C/5.00V,25,5.0,regulation,0V9_CORE DC error,0.2662862999999849,%,-1.5,1.5,PASS,0
++25C/5.00V,25,5.0,regulation,1V2_DDR DC error,0.00020311666666383843,%,-2.0,2.0,PASS,0
++25C/5.00V,25,5.0,regulation,VIN at the board,4.9999950894000005,V,,,PASS,0
++25C/5.00V,25,5.0,brownout,RESET_N assert after VIN < UVLO,7.644999999999907,us,,50,PASS,0
++25C/5.00V,25,5.0,brownout,RESET_N low before any rail < 95%,42.735000000000106,us,0.0,,PASS,0
++25C/5.00V,25,5.0,brownout,RESET_N transitions (assert + re-release),2.0,count,2.0,2.0,PASS,0
++25C/5.25V,25,5.25,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,0
++25C/5.25V,25,5.25,power_up,3V3_AUX overshoot,0.833333333333356,%,,3.0,PASS,0
++25C/5.25V,25,5.25,power_up,3V3_AUX settling (+/-2%),0.11826562499999987,ms,,1.0,PASS,0
++25C/5.25V,25,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,0
++25C/5.25V,25,5.25,power_up,1V8_IO ramp 10-90%,0.6399714285714284,ms,0.3,3.0,PASS,0
++25C/5.25V,25,5.25,power_up,1V8_IO overshoot,1.276097052823497,%,,3.0,PASS,0
++25C/5.25V,25,5.25,power_up,1V8_IO settling (+/-2%),0.09703214285714315,ms,,1.0,PASS,0
++25C/5.25V,25,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,0
++25C/5.25V,25,5.25,power_up,0V9_CORE ramp 10-90%,0.9601728571428572,ms,0.5,3.0,PASS,0
++25C/5.25V,25,5.25,power_up,0V9_CORE overshoot,1.4277035236937998,%,,3.0,PASS,0
++25C/5.25V,25,5.25,power_up,0V9_CORE settling (+/-2%),0.09655714285714251,ms,,1.0,PASS,0
++25C/5.25V,25,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,0
++25C/5.25V,25,5.25,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,0
++25C/5.25V,25,5.25,power_up,1V2_DDR overshoot,2.0677083333333255,%,,3.0,PASS,0
++25C/5.25V,25,5.25,power_up,1V2_DDR settling (+/-2%),0.10350000000000029,ms,,1.0,PASS,0
++25C/5.25V,25,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,0
++25C/5.25V,25,5.25,sequence,rail order,1.0,bool,1.0,,PASS,0
++25C/5.25V,25,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4800120535714287,ms,0.1,,PASS,0
++25C/5.25V,25,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5200521428571432,ms,0.1,,PASS,0
++25C/5.25V,25,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.359807142857143,ms,0.1,,PASS,0
++25C/5.25V,25,5.25,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,0
++25C/5.25V,25,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,0
++25C/5.25V,25,5.25,clock,PLL lock before reset release,7140.0,us,100,,PASS,0
++25C/5.25V,25,5.25,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,1
++25C/5.25V,25,5.25,power_up,3V3_AUX overshoot,0.833333333333356,%,,3.0,PASS,1
++25C/5.25V,25,5.25,power_up,3V3_AUX settling (+/-2%),0.11826562499999987,ms,,1.0,PASS,1
++25C/5.25V,25,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,1
++25C/5.25V,25,5.25,power_up,1V8_IO ramp 10-90%,0.6399714285714284,ms,0.3,3.0,PASS,1
++25C/5.25V,25,5.25,power_up,1V8_IO overshoot,1.276097052823497,%,,3.0,PASS,1
++25C/5.25V,25,5.25,power_up,1V8_IO settling (+/-2%),0.09703214285714315,ms,,1.0,PASS,1
++25C/5.25V,25,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,1
++25C/5.25V,25,5.25,power_up,0V9_CORE ramp 10-90%,0.9601728571428572,ms,0.5,3.0,PASS,1
++25C/5.25V,25,5.25,power_up,0V9_CORE overshoot,1.4277035236937998,%,,3.0,PASS,1
++25C/5.25V,25,5.25,power_up,0V9_CORE settling (+/-2%),0.09655714285714251,ms,,1.0,PASS,1
++25C/5.25V,25,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,1
++25C/5.25V,25,5.25,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,1
++25C/5.25V,25,5.25,power_up,1V2_DDR overshoot,2.0677083333333255,%,,3.0,PASS,1
++25C/5.25V,25,5.25,power_up,1V2_DDR settling (+/-2%),0.10350000000000029,ms,,1.0,PASS,1
++25C/5.25V,25,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,1
++25C/5.25V,25,5.25,sequence,rail order,1.0,bool,1.0,,PASS,1
++25C/5.25V,25,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4800120535714287,ms,0.1,,PASS,1
++25C/5.25V,25,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5200521428571432,ms,0.1,,PASS,1
++25C/5.25V,25,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.359807142857143,ms,0.1,,PASS,1
++25C/5.25V,25,5.25,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,1
++25C/5.25V,25,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,1
++25C/5.25V,25,5.25,clock,PLL lock before reset release,7140.0,us,100,,PASS,1
++25C/5.25V,25,5.25,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,2
++25C/5.25V,25,5.25,power_up,3V3_AUX overshoot,0.833333333333356,%,,3.0,PASS,2
++25C/5.25V,25,5.25,power_up,3V3_AUX settling (+/-2%),0.11826562499999987,ms,,1.0,PASS,2
++25C/5.25V,25,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,2
++25C/5.25V,25,5.25,power_up,1V8_IO ramp 10-90%,0.6399714285714284,ms,0.3,3.0,PASS,2
++25C/5.25V,25,5.25,power_up,1V8_IO overshoot,1.276097052823497,%,,3.0,PASS,2
++25C/5.25V,25,5.25,power_up,1V8_IO settling (+/-2%),0.09703214285714315,ms,,1.0,PASS,2
++25C/5.25V,25,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,2
++25C/5.25V,25,5.25,power_up,0V9_CORE ramp 10-90%,0.9601728571428572,ms,0.5,3.0,PASS,2
++25C/5.25V,25,5.25,power_up,0V9_CORE overshoot,1.4277035236937998,%,,3.0,PASS,2
++25C/5.25V,25,5.25,power_up,0V9_CORE settling (+/-2%),0.09655714285714251,ms,,1.0,PASS,2
++25C/5.25V,25,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,2
++25C/5.25V,25,5.25,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,2
++25C/5.25V,25,5.25,power_up,1V2_DDR overshoot,2.0677083333333255,%,,3.0,PASS,2
++25C/5.25V,25,5.25,power_up,1V2_DDR settling (+/-2%),0.10350000000000029,ms,,1.0,PASS,2
++25C/5.25V,25,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,2
++25C/5.25V,25,5.25,sequence,rail order,1.0,bool,1.0,,PASS,2
++25C/5.25V,25,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4800120535714287,ms,0.1,,PASS,2
++25C/5.25V,25,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5200521428571432,ms,0.1,,PASS,2
++25C/5.25V,25,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.359807142857143,ms,0.1,,PASS,2
++25C/5.25V,25,5.25,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,2
++25C/5.25V,25,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,2
++25C/5.25V,25,5.25,clock,PLL lock before reset release,7140.0,us,100,,PASS,2
++25C/5.25V,25,5.25,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,3
++25C/5.25V,25,5.25,power_up,3V3_AUX overshoot,0.833333333333356,%,,3.0,PASS,3
++25C/5.25V,25,5.25,power_up,3V3_AUX settling (+/-2%),0.11826562499999987,ms,,1.0,PASS,3
++25C/5.25V,25,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,3
++25C/5.25V,25,5.25,power_up,1V8_IO ramp 10-90%,0.6399714285714284,ms,0.3,3.0,PASS,3
++25C/5.25V,25,5.25,power_up,1V8_IO overshoot,1.276097052823497,%,,3.0,PASS,3
++25C/5.25V,25,5.25,power_up,1V8_IO settling (+/-2%),0.09703214285714315,ms,,1.0,PASS,3
++25C/5.25V,25,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,3
++25C/5.25V,25,5.25,power_up,0V9_CORE ramp 10-90%,0.9601728571428572,ms,0.5,3.0,PASS,3
++25C/5.25V,25,5.25,power_up,0V9_CORE overshoot,1.4277035236937998,%,,3.0,PASS,3
++25C/5.25V,25,5.25,power_up,0V9_CORE settling (+/-2%),0.09655714285714251,ms,,1.0,PASS,3
++25C/5.25V,25,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,3
++25C/5.25V,25,5.25,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,3
++25C/5.25V,25,5.25,power_up,1V2_DDR overshoot,2.0677083333333255,%,,3.0,PASS,3
++25C/5.25V,25,5.25,power_up,1V2_DDR settling (+/-2%),0.10350000000000029,ms,,1.0,PASS,3
++25C/5.25V,25,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,3
++25C/5.25V,25,5.25,sequence,rail order,1.0,bool,1.0,,PASS,3
++25C/5.25V,25,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4800120535714287,ms,0.1,,PASS,3
++25C/5.25V,25,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5200521428571432,ms,0.1,,PASS,3
++25C/5.25V,25,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.359807142857143,ms,0.1,,PASS,3
++25C/5.25V,25,5.25,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,3
++25C/5.25V,25,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,3
++25C/5.25V,25,5.25,clock,PLL lock before reset release,7140.0,us,100,,PASS,3
++25C/5.25V,25,5.25,power_up,3V3_AUX ramp 10-90%,0.7999687500000001,ms,0.3,3.0,PASS,4
++25C/5.25V,25,5.25,power_up,3V3_AUX overshoot,0.833333333333356,%,,3.0,PASS,4
++25C/5.25V,25,5.25,power_up,3V3_AUX settling (+/-2%),0.11826562499999987,ms,,1.0,PASS,4
++25C/5.25V,25,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,4
++25C/5.25V,25,5.25,power_up,1V8_IO ramp 10-90%,0.6399714285714284,ms,0.3,3.0,PASS,4
++25C/5.25V,25,5.25,power_up,1V8_IO overshoot,1.276097052823497,%,,3.0,PASS,4
++25C/5.25V,25,5.25,power_up,1V8_IO settling (+/-2%),0.09703214285714315,ms,,1.0,PASS,4
++25C/5.25V,25,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,4
++25C/5.25V,25,5.25,power_up,0V9_CORE ramp 10-90%,0.9601728571428572,ms,0.5,3.0,PASS,4
++25C/5.25V,25,5.25,power_up,0V9_CORE overshoot,1.4277035236937998,%,,3.0,PASS,4
++25C/5.25V,25,5.25,power_up,0V9_CORE settling (+/-2%),0.09655714285714251,ms,,1.0,PASS,4
++25C/5.25V,25,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,4
++25C/5.25V,25,5.25,power_up,1V2_DDR ramp 10-90%,0.47999999999999954,ms,0.3,3.0,PASS,4
++25C/5.25V,25,5.25,power_up,1V2_DDR overshoot,2.0677083333333255,%,,3.0,PASS,4
++25C/5.25V,25,5.25,power_up,1V2_DDR settling (+/-2%),0.10350000000000029,ms,,1.0,PASS,4
++25C/5.25V,25,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,4
++25C/5.25V,25,5.25,sequence,rail order,1.0,bool,1.0,,PASS,4
++25C/5.25V,25,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4800120535714287,ms,0.1,,PASS,4
++25C/5.25V,25,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5200521428571432,ms,0.1,,PASS,4
++25C/5.25V,25,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.359807142857143,ms,0.1,,PASS,4
++25C/5.25V,25,5.25,reset,RESET_N release after last PG,4.999875,ms,4.0,10.0,PASS,4
++25C/5.25V,25,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,4
++25C/5.25V,25,5.25,clock,PLL lock before reset release,7140.0,us,100,,PASS,4
++25C/5.25V,25,5.25,clock,REFCLK frequency error,0.0,ppm,-100,100,PASS,0
++25C/5.25V,25,5.25,clock,REFCLK duty cycle,49.99999999999978,%,45,55,PASS,0
++25C/5.25V,25,5.25,clock,REFCLK cycles in window before reset,89.0,count,50,,PASS,0
++25C/5.25V,25,5.25,clock,REFCLK period jitter (rms),2.590733712134878e-10,ps,,,PASS,0
++25C/5.25V,25,5.25,ripple,3V3_AUX ripple p-p (20 MHz BWL),10.078125,mV,,40,PASS,0
++25C/5.25V,25,5.25,ripple,3V3_AUX ripple rms,2.148913811503637,mV,,,PASS,0
++25C/5.25V,25,5.25,ripple,1V8_IO ripple p-p (20 MHz BWL),6.25,mV,,25,PASS,0
++25C/5.25V,25,5.25,ripple,1V8_IO ripple rms,1.374273544773255,mV,,,PASS,0
++25C/5.25V,25,5.25,ripple,0V9_CORE ripple p-p (20 MHz BWL),6.5234375,mV,,12,PASS,0
++25C/5.25V,25,5.25,ripple,0V9_CORE ripple rms,1.4152131346682293,mV,,,PASS,0
++25C/5.25V,25,5.25,ripple,1V2_DDR ripple p-p (20 MHz BWL),6.562500000000001,mV,,20,PASS,0
++25C/5.25V,25,5.25,ripple,1V2_DDR ripple rms,1.4429590474924525,mV,,,PASS,0
++25C/5.25V,25,5.25,load_step,0V9_CORE droop 1->6 A,27.45080078125,mV,,30,PASS,0
++25C/5.25V,25,5.25,load_step,0V9_CORE recovery to +/-1%,15.629999999999997,us,,60,PASS,0
++25C/5.25V,25,5.25,load_step,0V9_CORE static load-line shift,2.9195507812500003,mV,,,PASS,0
++25C/5.25V,25,5.25,load_step,0V9_CORE droop 1->6 A,27.45080078125,mV,,30,PASS,1
++25C/5.25V,25,5.25,load_step,0V9_CORE recovery to +/-1%,15.629999999999997,us,,60,PASS,1
++25C/5.25V,25,5.25,load_step,0V9_CORE static load-line shift,2.9195507812500003,mV,,,PASS,1
++25C/5.25V,25,5.25,load_step,0V9_CORE droop 1->6 A,27.45080078125,mV,,30,PASS,2
++25C/5.25V,25,5.25,load_step,0V9_CORE recovery to +/-1%,15.629999999999997,us,,60,PASS,2
++25C/5.25V,25,5.25,load_step,0V9_CORE static load-line shift,2.9195507812500003,mV,,,PASS,2
++25C/5.25V,25,5.25,regulation,3V3_AUX DC error,5.978787878113678e-05,%,-2.0,2.0,PASS,0
++25C/5.25V,25,5.25,regulation,1V8_IO DC error,-9.853333333698089e-05,%,-2.0,2.0,PASS,0
++25C/5.25V,25,5.25,regulation,0V9_CORE DC error,0.26680675111110386,%,-1.5,1.5,PASS,0
++25C/5.25V,25,5.25,regulation,1V2_DDR DC error,-0.0006894166666771007,%,-2.0,2.0,PASS,0
++25C/5.25V,25,5.25,regulation,VIN at the board,5.2500010576000005,V,,,PASS,0
++25C/5.25V,25,5.25,brownout,RESET_N assert after VIN < UVLO,7.589999999999897,us,,50,PASS,0
++25C/5.25V,25,5.25,brownout,RESET_N low before any rail < 95%,42.735000000000106,us,0.0,,PASS,0
++25C/5.25V,25,5.25,brownout,RESET_N transitions (assert + re-release),2.0,count,2.0,2.0,PASS,0
++85C/4.75V,85,4.75,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,0
++85C/4.75V,85,4.75,power_up,3V3_AUX overshoot,0.434556704926558,%,,3.0,PASS,0
++85C/4.75V,85,4.75,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,0
++85C/4.75V,85,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,0
++85C/4.75V,85,4.75,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,0
++85C/4.75V,85,4.75,power_up,1V8_IO overshoot,0.7668645206013524,%,,3.0,PASS,0
++85C/4.75V,85,4.75,power_up,1V8_IO settling (+/-2%),0.10339124999999942,ms,,1.0,PASS,0
++85C/4.75V,85,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,0
++85C/4.75V,85,4.75,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,0
++85C/4.75V,85,4.75,power_up,0V9_CORE overshoot,0.9297297297297444,%,,3.0,PASS,0
++85C/4.75V,85,4.75,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,0
++85C/4.75V,85,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,0
++85C/4.75V,85,4.75,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,0
++85C/4.75V,85,4.75,power_up,1V2_DDR overshoot,1.3357588357588248,%,,3.0,PASS,0
++85C/4.75V,85,4.75,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,0
++85C/4.75V,85,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,0
++85C/4.75V,85,4.75,sequence,rail order,1.0,bool,1.0,,PASS,0
++85C/4.75V,85,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4857087500000001,ms,0.1,,PASS,0
++85C/4.75V,85,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,0
++85C/4.75V,85,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,0
++85C/4.75V,85,4.75,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,0
++85C/4.75V,85,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,0
++85C/4.75V,85,4.75,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,0
++85C/4.75V,85,4.75,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,1
++85C/4.75V,85,4.75,power_up,3V3_AUX overshoot,0.434556704926558,%,,3.0,PASS,1
++85C/4.75V,85,4.75,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,1
++85C/4.75V,85,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,1
++85C/4.75V,85,4.75,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,1
++85C/4.75V,85,4.75,power_up,1V8_IO overshoot,0.7668645206013524,%,,3.0,PASS,1
++85C/4.75V,85,4.75,power_up,1V8_IO settling (+/-2%),0.10339124999999942,ms,,1.0,PASS,1
++85C/4.75V,85,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,1
++85C/4.75V,85,4.75,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,1
++85C/4.75V,85,4.75,power_up,0V9_CORE overshoot,0.9297297297297444,%,,3.0,PASS,1
++85C/4.75V,85,4.75,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,1
++85C/4.75V,85,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,1
++85C/4.75V,85,4.75,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,1
++85C/4.75V,85,4.75,power_up,1V2_DDR overshoot,1.3357588357588248,%,,3.0,PASS,1
++85C/4.75V,85,4.75,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,1
++85C/4.75V,85,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,1
++85C/4.75V,85,4.75,sequence,rail order,1.0,bool,1.0,,PASS,1
++85C/4.75V,85,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4857087500000001,ms,0.1,,PASS,1
++85C/4.75V,85,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,1
++85C/4.75V,85,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,1
++85C/4.75V,85,4.75,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,1
++85C/4.75V,85,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,1
++85C/4.75V,85,4.75,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,1
++85C/4.75V,85,4.75,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,2
++85C/4.75V,85,4.75,power_up,3V3_AUX overshoot,0.434556704926558,%,,3.0,PASS,2
++85C/4.75V,85,4.75,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,2
++85C/4.75V,85,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,2
++85C/4.75V,85,4.75,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,2
++85C/4.75V,85,4.75,power_up,1V8_IO overshoot,0.7668645206013524,%,,3.0,PASS,2
++85C/4.75V,85,4.75,power_up,1V8_IO settling (+/-2%),0.10339124999999942,ms,,1.0,PASS,2
++85C/4.75V,85,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,2
++85C/4.75V,85,4.75,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,2
++85C/4.75V,85,4.75,power_up,0V9_CORE overshoot,0.9297297297297444,%,,3.0,PASS,2
++85C/4.75V,85,4.75,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,2
++85C/4.75V,85,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,2
++85C/4.75V,85,4.75,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,2
++85C/4.75V,85,4.75,power_up,1V2_DDR overshoot,1.3357588357588248,%,,3.0,PASS,2
++85C/4.75V,85,4.75,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,2
++85C/4.75V,85,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,2
++85C/4.75V,85,4.75,sequence,rail order,1.0,bool,1.0,,PASS,2
++85C/4.75V,85,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4857087500000001,ms,0.1,,PASS,2
++85C/4.75V,85,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,2
++85C/4.75V,85,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,2
++85C/4.75V,85,4.75,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,2
++85C/4.75V,85,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,2
++85C/4.75V,85,4.75,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,2
++85C/4.75V,85,4.75,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,3
++85C/4.75V,85,4.75,power_up,3V3_AUX overshoot,0.434556704926558,%,,3.0,PASS,3
++85C/4.75V,85,4.75,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,3
++85C/4.75V,85,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,3
++85C/4.75V,85,4.75,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,3
++85C/4.75V,85,4.75,power_up,1V8_IO overshoot,0.7668645206013524,%,,3.0,PASS,3
++85C/4.75V,85,4.75,power_up,1V8_IO settling (+/-2%),0.10339124999999942,ms,,1.0,PASS,3
++85C/4.75V,85,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,3
++85C/4.75V,85,4.75,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,3
++85C/4.75V,85,4.75,power_up,0V9_CORE overshoot,0.9297297297297444,%,,3.0,PASS,3
++85C/4.75V,85,4.75,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,3
++85C/4.75V,85,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,3
++85C/4.75V,85,4.75,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,3
++85C/4.75V,85,4.75,power_up,1V2_DDR overshoot,1.3357588357588248,%,,3.0,PASS,3
++85C/4.75V,85,4.75,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,3
++85C/4.75V,85,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,3
++85C/4.75V,85,4.75,sequence,rail order,1.0,bool,1.0,,PASS,3
++85C/4.75V,85,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4857087500000001,ms,0.1,,PASS,3
++85C/4.75V,85,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,3
++85C/4.75V,85,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,3
++85C/4.75V,85,4.75,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,3
++85C/4.75V,85,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,3
++85C/4.75V,85,4.75,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,3
++85C/4.75V,85,4.75,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,4
++85C/4.75V,85,4.75,power_up,3V3_AUX overshoot,0.434556704926558,%,,3.0,PASS,4
++85C/4.75V,85,4.75,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,4
++85C/4.75V,85,4.75,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,4
++85C/4.75V,85,4.75,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,4
++85C/4.75V,85,4.75,power_up,1V8_IO overshoot,0.7668645206013524,%,,3.0,PASS,4
++85C/4.75V,85,4.75,power_up,1V8_IO settling (+/-2%),0.10339124999999942,ms,,1.0,PASS,4
++85C/4.75V,85,4.75,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,4
++85C/4.75V,85,4.75,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,4
++85C/4.75V,85,4.75,power_up,0V9_CORE overshoot,0.9297297297297444,%,,3.0,PASS,4
++85C/4.75V,85,4.75,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,4
++85C/4.75V,85,4.75,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,4
++85C/4.75V,85,4.75,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,4
++85C/4.75V,85,4.75,power_up,1V2_DDR overshoot,1.3357588357588248,%,,3.0,PASS,4
++85C/4.75V,85,4.75,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,4
++85C/4.75V,85,4.75,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,4
++85C/4.75V,85,4.75,sequence,rail order,1.0,bool,1.0,,PASS,4
++85C/4.75V,85,4.75,sequence,3V3_AUX PG -> 1V8_IO start,0.4857087500000001,ms,0.1,,PASS,4
++85C/4.75V,85,4.75,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,4
++85C/4.75V,85,4.75,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,4
++85C/4.75V,85,4.75,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,4
++85C/4.75V,85,4.75,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,4
++85C/4.75V,85,4.75,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,4
++85C/4.75V,85,4.75,clock,REFCLK frequency error,56.182931625459176,ppm,-100,100,PASS,0
++85C/4.75V,85,4.75,clock,REFCLK duty cycle,50.002809146581065,%,45,55,PASS,0
++85C/4.75V,85,4.75,clock,REFCLK cycles in window before reset,90.0,count,50,,PASS,0
++85C/4.75V,85,4.75,clock,REFCLK period jitter (rms),21.080520268866106,ps,,,PASS,0
++85C/4.75V,85,4.75,ripple,3V3_AUX ripple p-p (20 MHz BWL),8.59375,mV,,40,PASS,0
++85C/4.75V,85,4.75,ripple,3V3_AUX ripple rms,1.8950547121136487,mV,,,PASS,0
++85C/4.75V,85,4.75,ripple,1V8_IO ripple p-p (20 MHz BWL),5.546875,mV,,25,PASS,0
++85C/4.75V,85,4.75,ripple,1V8_IO ripple rms,1.2041207450507192,mV,,,PASS,0
++85C/4.75V,85,4.75,ripple,0V9_CORE ripple p-p (20 MHz BWL),5.6640625,mV,,12,PASS,0
++85C/4.75V,85,4.75,ripple,0V9_CORE ripple rms,1.246764821931507,mV,,,PASS,0
++85C/4.75V,85,4.75,ripple,1V2_DDR ripple p-p (20 MHz BWL),5.9375,mV,,20,PASS,0
++85C/4.75V,85,4.75,ripple,1V2_DDR ripple rms,1.2659454994206938,mV,,,PASS,0
++85C/4.75V,85,4.75,load_step,0V9_CORE droop 1->6 A,25.49681640625,mV,,30,PASS,0
++85C/4.75V,85,4.75,load_step,0V9_CORE recovery to +/-1%,14.420000000000002,us,,60,PASS,0
++85C/4.75V,85,4.75,load_step,0V9_CORE static load-line shift,2.9968164062500002,mV,,,PASS,0
++85C/4.75V,85,4.75,load_step,0V9_CORE droop 1->6 A,25.49681640625,mV,,30,PASS,1
++85C/4.75V,85,4.75,load_step,0V9_CORE recovery to +/-1%,14.420000000000002,us,,60,PASS,1
++85C/4.75V,85,4.75,load_step,0V9_CORE static load-line shift,2.9968164062500002,mV,,,PASS,1
++85C/4.75V,85,4.75,load_step,0V9_CORE droop 1->6 A,25.49681640625,mV,,30,PASS,2
++85C/4.75V,85,4.75,load_step,0V9_CORE recovery to +/-1%,14.420000000000002,us,,60,PASS,2
++85C/4.75V,85,4.75,load_step,0V9_CORE static load-line shift,2.9968164062500002,mV,,,PASS,2
++85C/4.75V,85,4.75,regulation,3V3_AUX DC error,0.2397368363636243,%,-2.0,2.0,PASS,0
++85C/4.75V,85,4.75,regulation,1V8_IO DC error,0.1796241666666587,%,-2.0,2.0,PASS,0
++85C/4.75V,85,4.75,regulation,0V9_CORE DC error,0.6267329555555534,%,-1.5,1.5,PASS,0
++85C/4.75V,85,4.75,regulation,1V2_DDR DC error,0.21000876666668056,%,-2.0,2.0,PASS,0
++85C/4.75V,85,4.75,regulation,VIN at the board,4.7499942018,V,,,PASS,0
++85C/4.75V,85,4.75,brownout,RESET_N assert after VIN < UVLO,7.7157142857142045,us,,50,PASS,0
++85C/4.75V,85,4.75,brownout,RESET_N low before any rail < 95%,47.058000000000185,us,0.0,,PASS,0
++85C/4.75V,85,4.75,brownout,RESET_N transitions (assert + re-release),2.0,count,2.0,2.0,PASS,0
++85C/5.00V,85,5.0,power_up,3V3_AUX ramp 10-90%,0.8576000000000003,ms,0.3,3.0,PASS,0
++85C/5.00V,85,5.0,power_up,3V3_AUX overshoot,0.47236655644780345,%,,3.0,PASS,0
++85C/5.00V,85,5.0,power_up,3V3_AUX settling (+/-2%),0.08644999999999964,ms,,1.0,PASS,0
++85C/5.00V,85,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,0
++85C/5.00V,85,5.0,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,0
++85C/5.00V,85,5.0,power_up,1V8_IO overshoot,0.7625319526883296,%,,3.0,PASS,0
++85C/5.00V,85,5.0,power_up,1V8_IO settling (+/-2%),0.10264124999999955,ms,,1.0,PASS,0
++85C/5.00V,85,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,0
++85C/5.00V,85,5.0,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,0
++85C/5.00V,85,5.0,power_up,0V9_CORE overshoot,0.9600000000000242,%,,3.0,PASS,0
++85C/5.00V,85,5.0,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,0
++85C/5.00V,85,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,0
++85C/5.00V,85,5.0,power_up,1V2_DDR ramp 10-90%,0.5145600296442686,ms,0.3,3.0,PASS,0
++85C/5.00V,85,5.0,power_up,1V2_DDR overshoot,1.3668728236577856,%,,3.0,PASS,0
++85C/5.00V,85,5.0,power_up,1V2_DDR settling (+/-2%),0.08171931818181863,ms,,1.0,PASS,0
++85C/5.00V,85,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,0
++85C/5.00V,85,5.0,sequence,rail order,1.0,bool,1.0,,PASS,0
++85C/5.00V,85,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.4857537499999998,ms,0.1,,PASS,0
++85C/5.00V,85,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,0
++85C/5.00V,85,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422958074534134,ms,0.1,,PASS,0
++85C/5.00V,85,5.0,reset,RESET_N release after last PG,4.999844318181819,ms,4.0,10.0,PASS,0
++85C/5.00V,85,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,0
++85C/5.00V,85,5.0,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,0
++85C/5.00V,85,5.0,power_up,3V3_AUX ramp 10-90%,0.8576000000000003,ms,0.3,3.0,PASS,1
++85C/5.00V,85,5.0,power_up,3V3_AUX overshoot,0.47236655644780345,%,,3.0,PASS,1
++85C/5.00V,85,5.0,power_up,3V3_AUX settling (+/-2%),0.08644999999999964,ms,,1.0,PASS,1
++85C/5.00V,85,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,1
++85C/5.00V,85,5.0,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,1
++85C/5.00V,85,5.0,power_up,1V8_IO overshoot,0.7625319526883296,%,,3.0,PASS,1
++85C/5.00V,85,5.0,power_up,1V8_IO settling (+/-2%),0.10264124999999955,ms,,1.0,PASS,1
++85C/5.00V,85,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,1
++85C/5.00V,85,5.0,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,1
++85C/5.00V,85,5.0,power_up,0V9_CORE overshoot,0.9600000000000242,%,,3.0,PASS,1
++85C/5.00V,85,5.0,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,1
++85C/5.00V,85,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,1
++85C/5.00V,85,5.0,power_up,1V2_DDR ramp 10-90%,0.5145600296442686,ms,0.3,3.0,PASS,1
++85C/5.00V,85,5.0,power_up,1V2_DDR overshoot,1.3668728236577856,%,,3.0,PASS,1
++85C/5.00V,85,5.0,power_up,1V2_DDR settling (+/-2%),0.08171931818181863,ms,,1.0,PASS,1
++85C/5.00V,85,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,1
++85C/5.00V,85,5.0,sequence,rail order,1.0,bool,1.0,,PASS,1
++85C/5.00V,85,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.4857537499999998,ms,0.1,,PASS,1
++85C/5.00V,85,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,1
++85C/5.00V,85,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422958074534134,ms,0.1,,PASS,1
++85C/5.00V,85,5.0,reset,RESET_N release after last PG,4.999844318181819,ms,4.0,10.0,PASS,1
++85C/5.00V,85,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,1
++85C/5.00V,85,5.0,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,1
++85C/5.00V,85,5.0,power_up,3V3_AUX ramp 10-90%,0.8576000000000003,ms,0.3,3.0,PASS,2
++85C/5.00V,85,5.0,power_up,3V3_AUX overshoot,0.47236655644780345,%,,3.0,PASS,2
++85C/5.00V,85,5.0,power_up,3V3_AUX settling (+/-2%),0.08644999999999964,ms,,1.0,PASS,2
++85C/5.00V,85,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,2
++85C/5.00V,85,5.0,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,2
++85C/5.00V,85,5.0,power_up,1V8_IO overshoot,0.7625319526883296,%,,3.0,PASS,2
++85C/5.00V,85,5.0,power_up,1V8_IO settling (+/-2%),0.10264124999999955,ms,,1.0,PASS,2
++85C/5.00V,85,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,2
++85C/5.00V,85,5.0,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,2
++85C/5.00V,85,5.0,power_up,0V9_CORE overshoot,0.9600000000000242,%,,3.0,PASS,2
++85C/5.00V,85,5.0,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,2
++85C/5.00V,85,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,2
++85C/5.00V,85,5.0,power_up,1V2_DDR ramp 10-90%,0.5145600296442686,ms,0.3,3.0,PASS,2
++85C/5.00V,85,5.0,power_up,1V2_DDR overshoot,1.3668728236577856,%,,3.0,PASS,2
++85C/5.00V,85,5.0,power_up,1V2_DDR settling (+/-2%),0.08171931818181863,ms,,1.0,PASS,2
++85C/5.00V,85,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,2
++85C/5.00V,85,5.0,sequence,rail order,1.0,bool,1.0,,PASS,2
++85C/5.00V,85,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.4857537499999998,ms,0.1,,PASS,2
++85C/5.00V,85,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,2
++85C/5.00V,85,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422958074534134,ms,0.1,,PASS,2
++85C/5.00V,85,5.0,reset,RESET_N release after last PG,4.999844318181819,ms,4.0,10.0,PASS,2
++85C/5.00V,85,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,2
++85C/5.00V,85,5.0,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,2
++85C/5.00V,85,5.0,power_up,3V3_AUX ramp 10-90%,0.8576000000000003,ms,0.3,3.0,PASS,3
++85C/5.00V,85,5.0,power_up,3V3_AUX overshoot,0.47236655644780345,%,,3.0,PASS,3
++85C/5.00V,85,5.0,power_up,3V3_AUX settling (+/-2%),0.08644999999999964,ms,,1.0,PASS,3
++85C/5.00V,85,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,3
++85C/5.00V,85,5.0,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,3
++85C/5.00V,85,5.0,power_up,1V8_IO overshoot,0.7625319526883296,%,,3.0,PASS,3
++85C/5.00V,85,5.0,power_up,1V8_IO settling (+/-2%),0.10264124999999955,ms,,1.0,PASS,3
++85C/5.00V,85,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,3
++85C/5.00V,85,5.0,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,3
++85C/5.00V,85,5.0,power_up,0V9_CORE overshoot,0.9600000000000242,%,,3.0,PASS,3
++85C/5.00V,85,5.0,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,3
++85C/5.00V,85,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,3
++85C/5.00V,85,5.0,power_up,1V2_DDR ramp 10-90%,0.5145600296442686,ms,0.3,3.0,PASS,3
++85C/5.00V,85,5.0,power_up,1V2_DDR overshoot,1.3668728236577856,%,,3.0,PASS,3
++85C/5.00V,85,5.0,power_up,1V2_DDR settling (+/-2%),0.08171931818181863,ms,,1.0,PASS,3
++85C/5.00V,85,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,3
++85C/5.00V,85,5.0,sequence,rail order,1.0,bool,1.0,,PASS,3
++85C/5.00V,85,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.4857537499999998,ms,0.1,,PASS,3
++85C/5.00V,85,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,3
++85C/5.00V,85,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422958074534134,ms,0.1,,PASS,3
++85C/5.00V,85,5.0,reset,RESET_N release after last PG,4.999844318181819,ms,4.0,10.0,PASS,3
++85C/5.00V,85,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,3
++85C/5.00V,85,5.0,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,3
++85C/5.00V,85,5.0,power_up,3V3_AUX ramp 10-90%,0.8576000000000003,ms,0.3,3.0,PASS,4
++85C/5.00V,85,5.0,power_up,3V3_AUX overshoot,0.47236655644780345,%,,3.0,PASS,4
++85C/5.00V,85,5.0,power_up,3V3_AUX settling (+/-2%),0.08644999999999964,ms,,1.0,PASS,4
++85C/5.00V,85,5.0,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,4
++85C/5.00V,85,5.0,power_up,1V8_IO ramp 10-90%,0.6860550000000005,ms,0.3,3.0,PASS,4
++85C/5.00V,85,5.0,power_up,1V8_IO overshoot,0.7625319526883296,%,,3.0,PASS,4
++85C/5.00V,85,5.0,power_up,1V8_IO settling (+/-2%),0.10264124999999955,ms,,1.0,PASS,4
++85C/5.00V,85,5.0,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,4
++85C/5.00V,85,5.0,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,4
++85C/5.00V,85,5.0,power_up,0V9_CORE overshoot,0.9600000000000242,%,,3.0,PASS,4
++85C/5.00V,85,5.0,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,4
++85C/5.00V,85,5.0,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,4
++85C/5.00V,85,5.0,power_up,1V2_DDR ramp 10-90%,0.5145600296442686,ms,0.3,3.0,PASS,4
++85C/5.00V,85,5.0,power_up,1V2_DDR overshoot,1.3668728236577856,%,,3.0,PASS,4
++85C/5.00V,85,5.0,power_up,1V2_DDR settling (+/-2%),0.08171931818181863,ms,,1.0,PASS,4
++85C/5.00V,85,5.0,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,4
++85C/5.00V,85,5.0,sequence,rail order,1.0,bool,1.0,,PASS,4
++85C/5.00V,85,5.0,sequence,3V3_AUX PG -> 1V8_IO start,0.4857537499999998,ms,0.1,,PASS,4
++85C/5.00V,85,5.0,sequence,1V8_IO PG -> 0V9_CORE start,0.5286680357142848,ms,0.1,,PASS,4
++85C/5.00V,85,5.0,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422958074534134,ms,0.1,,PASS,4
++85C/5.00V,85,5.0,reset,RESET_N release after last PG,4.999844318181819,ms,4.0,10.0,PASS,4
++85C/5.00V,85,5.0,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,4
++85C/5.00V,85,5.0,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,4
++85C/5.00V,85,5.0,clock,REFCLK frequency error,56.182931625459176,ppm,-100,100,PASS,0
++85C/5.00V,85,5.0,clock,REFCLK duty cycle,50.002809146581065,%,45,55,PASS,0
++85C/5.00V,85,5.0,clock,REFCLK cycles in window before reset,90.0,count,50,,PASS,0
++85C/5.00V,85,5.0,clock,REFCLK period jitter (rms),21.080520268866106,ps,,,PASS,0
++85C/5.00V,85,5.0,ripple,3V3_AUX ripple p-p (20 MHz BWL),8.4765625,mV,,40,PASS,0
++85C/5.00V,85,5.0,ripple,3V3_AUX ripple rms,1.8910562524684453,mV,,,PASS,0
++85C/5.00V,85,5.0,ripple,1V8_IO ripple p-p (20 MHz BWL),5.664062500000001,mV,,25,PASS,0
++85C/5.00V,85,5.0,ripple,1V8_IO ripple rms,1.2057470965792418,mV,,,PASS,0
++85C/5.00V,85,5.0,ripple,0V9_CORE ripple p-p (20 MHz BWL),5.5859375,mV,,12,PASS,0
++85C/5.00V,85,5.0,ripple,0V9_CORE ripple rms,1.2454426197508244,mV,,,PASS,0
++85C/5.00V,85,5.0,ripple,1V2_DDR ripple p-p (20 MHz BWL),5.7421875,mV,,20,PASS,0
++85C/5.00V,85,5.0,ripple,1V2_DDR ripple rms,1.262063341644389,mV,,,PASS,0
++85C/5.00V,85,5.0,load_step,0V9_CORE droop 1->6 A,25.64232421875,mV,,30,PASS,0
++85C/5.00V,85,5.0,load_step,0V9_CORE recovery to +/-1%,14.409999999999998,us,,60,PASS,0
++85C/5.00V,85,5.0,load_step,0V9_CORE static load-line shift,2.98607421875,mV,,,PASS,0
++85C/5.00V,85,5.0,load_step,0V9_CORE droop 1->6 A,25.64232421875,mV,,30,PASS,1
++85C/5.00V,85,5.0,load_step,0V9_CORE recovery to +/-1%,14.409999999999998,us,,60,PASS,1
++85C/5.00V,85,5.0,load_step,0V9_CORE static load-line shift,2.98607421875,mV,,,PASS,1
++85C/5.00V,85,5.0,load_step,0V9_CORE droop 1->6 A,25.64232421875,mV,,30,PASS,2
++85C/5.00V,85,5.0,load_step,0V9_CORE recovery to +/-1%,14.409999999999998,us,,60,PASS,2
++85C/5.00V,85,5.0,load_step,0V9_CORE static load-line shift,2.98607421875,mV,,,PASS,2
++85C/5.00V,85,5.0,regulation,3V3_AUX DC error,0.23982861818181433,%,-2.0,2.0,PASS,0
++85C/5.00V,85,5.0,regulation,1V8_IO DC error,0.18053194444442866,%,-2.0,2.0,PASS,0
++85C/5.00V,85,5.0,regulation,0V9_CORE DC error,0.6274231755555526,%,-1.5,1.5,PASS,0
++85C/5.00V,85,5.0,regulation,1V2_DDR DC error,0.20995280000000172,%,-2.0,2.0,PASS,0
++85C/5.00V,85,5.0,regulation,VIN at the board,5.000003309,V,,,PASS,0
++85C/5.00V,85,5.0,brownout,RESET_N assert after VIN < UVLO,7.644999999999907,us,,50,PASS,0
++85C/5.00V,85,5.0,brownout,RESET_N low before any rail < 95%,47.058000000000185,us,0.0,,PASS,0
++85C/5.00V,85,5.0,brownout,RESET_N transitions (assert + re-release),2.0,count,2.0,2.0,PASS,0
++85C/5.25V,85,5.25,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,0
++85C/5.25V,85,5.25,power_up,3V3_AUX overshoot,0.4912380142648059,%,,3.0,PASS,0
++85C/5.25V,85,5.25,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,0
++85C/5.25V,85,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,0
++85C/5.25V,85,5.25,power_up,1V8_IO ramp 10-90%,0.6860850000000004,ms,0.3,3.0,PASS,0
++85C/5.25V,85,5.25,power_up,1V8_IO overshoot,0.8058227190018256,%,,3.0,PASS,0
++85C/5.25V,85,5.25,power_up,1V8_IO settling (+/-2%),0.10335749999999984,ms,,1.0,PASS,0
++85C/5.25V,85,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,0
++85C/5.25V,85,5.25,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,0
++85C/5.25V,85,5.25,power_up,0V9_CORE overshoot,0.9902702702702916,%,,3.0,PASS,0
++85C/5.25V,85,5.25,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,0
++85C/5.25V,85,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,0
++85C/5.25V,85,5.25,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,0
++85C/5.25V,85,5.25,power_up,1V2_DDR overshoot,1.403326403326401,%,,3.0,PASS,0
++85C/5.25V,85,5.25,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,0
++85C/5.25V,85,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,0
++85C/5.25V,85,5.25,sequence,rail order,1.0,bool,1.0,,PASS,0
++85C/5.25V,85,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4857124999999999,ms,0.1,,PASS,0
++85C/5.25V,85,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5286342857142852,ms,0.1,,PASS,0
++85C/5.25V,85,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,0
++85C/5.25V,85,5.25,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,0
++85C/5.25V,85,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,0
++85C/5.25V,85,5.25,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,0
++85C/5.25V,85,5.25,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,1
++85C/5.25V,85,5.25,power_up,3V3_AUX overshoot,0.4912380142648059,%,,3.0,PASS,1
++85C/5.25V,85,5.25,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,1
++85C/5.25V,85,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,1
++85C/5.25V,85,5.25,power_up,1V8_IO ramp 10-90%,0.6860850000000004,ms,0.3,3.0,PASS,1
++85C/5.25V,85,5.25,power_up,1V8_IO overshoot,0.8058227190018256,%,,3.0,PASS,1
++85C/5.25V,85,5.25,power_up,1V8_IO settling (+/-2%),0.10335749999999984,ms,,1.0,PASS,1
++85C/5.25V,85,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,1
++85C/5.25V,85,5.25,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,1
++85C/5.25V,85,5.25,power_up,0V9_CORE overshoot,0.9902702702702916,%,,3.0,PASS,1
++85C/5.25V,85,5.25,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,1
++85C/5.25V,85,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,1
++85C/5.25V,85,5.25,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,1
++85C/5.25V,85,5.25,power_up,1V2_DDR overshoot,1.403326403326401,%,,3.0,PASS,1
++85C/5.25V,85,5.25,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,1
++85C/5.25V,85,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,1
++85C/5.25V,85,5.25,sequence,rail order,1.0,bool,1.0,,PASS,1
++85C/5.25V,85,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4857124999999999,ms,0.1,,PASS,1
++85C/5.25V,85,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5286342857142852,ms,0.1,,PASS,1
++85C/5.25V,85,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,1
++85C/5.25V,85,5.25,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,1
++85C/5.25V,85,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,1
++85C/5.25V,85,5.25,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,1
++85C/5.25V,85,5.25,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,2
++85C/5.25V,85,5.25,power_up,3V3_AUX overshoot,0.4912380142648059,%,,3.0,PASS,2
++85C/5.25V,85,5.25,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,2
++85C/5.25V,85,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,2
++85C/5.25V,85,5.25,power_up,1V8_IO ramp 10-90%,0.6860850000000004,ms,0.3,3.0,PASS,2
++85C/5.25V,85,5.25,power_up,1V8_IO overshoot,0.8058227190018256,%,,3.0,PASS,2
++85C/5.25V,85,5.25,power_up,1V8_IO settling (+/-2%),0.10335749999999984,ms,,1.0,PASS,2
++85C/5.25V,85,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,2
++85C/5.25V,85,5.25,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,2
++85C/5.25V,85,5.25,power_up,0V9_CORE overshoot,0.9902702702702916,%,,3.0,PASS,2
++85C/5.25V,85,5.25,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,2
++85C/5.25V,85,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,2
++85C/5.25V,85,5.25,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,2
++85C/5.25V,85,5.25,power_up,1V2_DDR overshoot,1.403326403326401,%,,3.0,PASS,2
++85C/5.25V,85,5.25,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,2
++85C/5.25V,85,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,2
++85C/5.25V,85,5.25,sequence,rail order,1.0,bool,1.0,,PASS,2
++85C/5.25V,85,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4857124999999999,ms,0.1,,PASS,2
++85C/5.25V,85,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5286342857142852,ms,0.1,,PASS,2
++85C/5.25V,85,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,2
++85C/5.25V,85,5.25,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,2
++85C/5.25V,85,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,2
++85C/5.25V,85,5.25,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,2
++85C/5.25V,85,5.25,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,3
++85C/5.25V,85,5.25,power_up,3V3_AUX overshoot,0.4912380142648059,%,,3.0,PASS,3
++85C/5.25V,85,5.25,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,3
++85C/5.25V,85,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,3
++85C/5.25V,85,5.25,power_up,1V8_IO ramp 10-90%,0.6860850000000004,ms,0.3,3.0,PASS,3
++85C/5.25V,85,5.25,power_up,1V8_IO overshoot,0.8058227190018256,%,,3.0,PASS,3
++85C/5.25V,85,5.25,power_up,1V8_IO settling (+/-2%),0.10335749999999984,ms,,1.0,PASS,3
++85C/5.25V,85,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,3
++85C/5.25V,85,5.25,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,3
++85C/5.25V,85,5.25,power_up,0V9_CORE overshoot,0.9902702702702916,%,,3.0,PASS,3
++85C/5.25V,85,5.25,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,3
++85C/5.25V,85,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,3
++85C/5.25V,85,5.25,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,3
++85C/5.25V,85,5.25,power_up,1V2_DDR overshoot,1.403326403326401,%,,3.0,PASS,3
++85C/5.25V,85,5.25,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,3
++85C/5.25V,85,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,3
++85C/5.25V,85,5.25,sequence,rail order,1.0,bool,1.0,,PASS,3
++85C/5.25V,85,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4857124999999999,ms,0.1,,PASS,3
++85C/5.25V,85,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5286342857142852,ms,0.1,,PASS,3
++85C/5.25V,85,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,3
++85C/5.25V,85,5.25,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,3
++85C/5.25V,85,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,3
++85C/5.25V,85,5.25,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,3
++85C/5.25V,85,5.25,power_up,3V3_AUX ramp 10-90%,0.85764,ms,0.3,3.0,PASS,4
++85C/5.25V,85,5.25,power_up,3V3_AUX overshoot,0.4912380142648059,%,,3.0,PASS,4
++85C/5.25V,85,5.25,power_up,3V3_AUX settling (+/-2%),0.0864049999999999,ms,,1.0,PASS,4
++85C/5.25V,85,5.25,power_up,3V3_AUX monotonic dip,0.0,mV,,20,PASS,4
++85C/5.25V,85,5.25,power_up,1V8_IO ramp 10-90%,0.6860850000000004,ms,0.3,3.0,PASS,4
++85C/5.25V,85,5.25,power_up,1V8_IO overshoot,0.8058227190018256,%,,3.0,PASS,4
++85C/5.25V,85,5.25,power_up,1V8_IO settling (+/-2%),0.10335749999999984,ms,,1.0,PASS,4
++85C/5.25V,85,5.25,power_up,1V8_IO monotonic dip,0.0,mV,,15,PASS,4
++85C/5.25V,85,5.25,power_up,0V9_CORE ramp 10-90%,1.029214285714286,ms,0.5,3.0,PASS,4
++85C/5.25V,85,5.25,power_up,0V9_CORE overshoot,0.9902702702702916,%,,3.0,PASS,4
++85C/5.25V,85,5.25,power_up,0V9_CORE settling (+/-2%),0.10325892857142825,ms,,1.0,PASS,4
++85C/5.25V,85,5.25,power_up,0V9_CORE monotonic dip,0.0,mV,,10,PASS,4
++85C/5.25V,85,5.25,power_up,1V2_DDR ramp 10-90%,0.5145326086956528,ms,0.3,3.0,PASS,4
++85C/5.25V,85,5.25,power_up,1V2_DDR overshoot,1.403326403326401,%,,3.0,PASS,4
++85C/5.25V,85,5.25,power_up,1V2_DDR settling (+/-2%),0.08175000000000023,ms,,1.0,PASS,4
++85C/5.25V,85,5.25,power_up,1V2_DDR monotonic dip,0.0,mV,,12,PASS,4
++85C/5.25V,85,5.25,sequence,rail order,1.0,bool,1.0,,PASS,4
++85C/5.25V,85,5.25,sequence,3V3_AUX PG -> 1V8_IO start,0.4857124999999999,ms,0.1,,PASS,4
++85C/5.25V,85,5.25,sequence,1V8_IO PG -> 0V9_CORE start,0.5286342857142852,ms,0.1,,PASS,4
++85C/5.25V,85,5.25,sequence,0V9_CORE PG -> 1V2_DDR start,0.36422631987577564,ms,0.1,,PASS,4
++85C/5.25V,85,5.25,reset,RESET_N release after last PG,4.999875000000001,ms,4.0,10.0,PASS,4
++85C/5.25V,85,5.25,reset,RESET_N transitions during power-up,1.0,count,1.0,1.0,PASS,4
++85C/5.25V,85,5.25,clock,PLL lock before reset release,7256.250000000001,us,100,,PASS,4
++85C/5.25V,85,5.25,clock,REFCLK frequency error,56.182931625459176,ppm,-100,100,PASS,0
++85C/5.25V,85,5.25,clock,REFCLK duty cycle,50.002809146581065,%,45,55,PASS,0
++85C/5.25V,85,5.25,clock,REFCLK cycles in window before reset,90.0,count,50,,PASS,0
++85C/5.25V,85,5.25,clock,REFCLK period jitter (rms),21.080520268866106,ps,,,PASS,0
++85C/5.25V,85,5.25,ripple,3V3_AUX ripple p-p (20 MHz BWL),8.4765625,mV,,40,PASS,0
++85C/5.25V,85,5.25,ripple,3V3_AUX ripple rms,1.8940614550961645,mV,,,PASS,0
++85C/5.25V,85,5.25,ripple,1V8_IO ripple p-p (20 MHz BWL),5.390625000000001,mV,,25,PASS,0
++85C/5.25V,85,5.25,ripple,1V8_IO ripple rms,1.2069238821188564,mV,,,PASS,0
++85C/5.25V,85,5.25,ripple,0V9_CORE ripple p-p (20 MHz BWL),5.859375,mV,,12,PASS,0
++85C/5.25V,85,5.25,ripple,0V9_CORE ripple rms,1.2439376610947146,mV,,,PASS,0
++85C/5.25V,85,5.25,ripple,1V2_DDR ripple p-p (20 MHz BWL),5.7421875,mV,,20,PASS,0
++85C/5.25V,85,5.25,ripple,1V2_DDR ripple rms,1.2676496863888436,mV,,,PASS,0
++85C/5.25V,85,5.25,load_step,0V9_CORE droop 1->6 A,25.715898437499998,mV,,30,PASS,0
++85C/5.25V,85,5.25,load_step,0V9_CORE recovery to +/-1%,14.420000000000002,us,,60,PASS,0
++85C/5.25V,85,5.25,load_step,0V9_CORE static load-line shift,2.9815234374999995,mV,,,PASS,0
++85C/5.25V,85,5.25,load_step,0V9_CORE droop 1->6 A,25.715898437499998,mV,,30,PASS,1
++85C/5.25V,85,5.25,load_step,0V9_CORE recovery to +/-1%,14.420000000000002,us,,60,PASS,1
++85C/5.25V,85,5.25,load_step,0V9_CORE static load-line shift,2.9815234374999995,mV,,,PASS,1
++85C/5.25V,85,5.25,load_step,0V9_CORE droop 1->6 A,25.715898437499998,mV,,30,PASS,2
++85C/5.25V,85,5.25,load_step,0V9_CORE recovery to +/-1%,14.420000000000002,us,,60,PASS,2
++85C/5.25V,85,5.25,load_step,0V9_CORE static load-line shift,2.9815234374999995,mV,,,PASS,2
++85C/5.25V,85,5.25,regulation,3V3_AUX DC error,0.2400079090909113,%,-2.0,2.0,PASS,0
++85C/5.25V,85,5.25,regulation,1V8_IO DC error,0.17990707777777448,%,-2.0,2.0,PASS,0
++85C/5.25V,85,5.25,regulation,0V9_CORE DC error,0.6254176399999922,%,-1.5,1.5,PASS,0
++85C/5.25V,85,5.25,regulation,1V2_DDR DC error,0.20983676666668227,%,-2.0,2.0,PASS,0
++85C/5.25V,85,5.25,regulation,VIN at the board,5.2499988576,V,,,PASS,0
++85C/5.25V,85,5.25,brownout,RESET_N assert after VIN < UVLO,7.589999999999897,us,,50,PASS,0
++85C/5.25V,85,5.25,brownout,RESET_N low before any rail < 95%,47.058000000000185,us,0.0,,PASS,0
++85C/5.25V,85,5.25,brownout,RESET_N transitions (assert + re-release),2.0,count,2.0,2.0,PASS,0
+-40C/5.00V,-40,5.0,margin,0V9_CORE lowest passing margin,-2.5,%,,-5.0,FAIL,0
+-40C/5.00V,-40,5.0,margin,0V9_CORE highest passing margin,10,%,5.0,,PASS,0
++25C/5.00V,25,5.0,margin,0V9_CORE lowest passing margin,-5,%,,-5.0,PASS,0
++25C/5.00V,25,5.0,margin,0V9_CORE highest passing margin,7.5,%,5.0,,PASS,0
++85C/5.00V,85,5.0,margin,0V9_CORE lowest passing margin,-10,%,,-5.0,PASS,0
++85C/5.00V,85,5.0,margin,0V9_CORE highest passing margin,7.5,%,5.0,,PASS,0

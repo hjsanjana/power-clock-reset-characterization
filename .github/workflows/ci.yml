@@ -1,0 +1,19 @@
+name: ci
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .[test]
+      - name: Unit + simulated-bench tests
+        run: pytest -q
+      - name: Quick simulated campaign (limit violations at cold are expected)
+        run: python -m pcrbench run --sim --quick --out results/ci || test $? -eq 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sim-report
+          path: results/ci

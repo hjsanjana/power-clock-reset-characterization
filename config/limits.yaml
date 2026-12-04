@@ -1,0 +1,28 @@
+# Pass/fail limits (from the board's power design spec)
+rails:
+  3V3_AUX:  {nominal: 3.30, regulation_pct: 2.0, ramp_ms: [0.3, 3.0], overshoot_pct: 3.0, settle_ms: 1.0, ripple_mvpp: 40, monotonic_mv: 20}
+  1V8_IO:   {nominal: 1.80, regulation_pct: 2.0, ramp_ms: [0.3, 3.0], overshoot_pct: 3.0, settle_ms: 1.0, ripple_mvpp: 25, monotonic_mv: 15}
+  0V9_CORE: {nominal: 0.90, regulation_pct: 1.5, ramp_ms: [0.5, 3.0], overshoot_pct: 3.0, settle_ms: 1.0, ripple_mvpp: 12, monotonic_mv: 10}
+  1V2_DDR:  {nominal: 1.20, regulation_pct: 2.0, ramp_ms: [0.3, 3.0], overshoot_pct: 3.0, settle_ms: 1.0, ripple_mvpp: 20, monotonic_mv: 12}
+
+sequence:
+  order: [3V3_AUX, 1V8_IO, 0V9_CORE, 1V2_DDR]
+  min_gap_ms: 0.10        # next rail starts >= 0.1 ms after the previous power-good
+
+reset:
+  release_after_last_pg_ms: [4.0, 10.0]
+  brownout_assert_us: 50  # VIN below UVLO -> RESET_N low
+  assert_before_rail_pct: 95
+
+clock:
+  freq_hz: 25.0e+6   # YAML 1.1 needs the exponent sign to parse a float
+  ppm: 100
+  duty_pct: [45, 55]
+  stable_before_reset_us: 100
+  min_cycles_before_reset: 50
+
+load_step:
+  i0_a: 1.0
+  i1_a: 6.0
+  droop_mv: 30
+  recovery_us: 60
